@@ -1,7 +1,7 @@
-# 📚 Hyand APEX Tutorial Hub  
-**by Hyand (ehemals MT AG)**  
+# 📚 HyPlus APEX Tutorial Hub  
+**by HyPlus**  
 
-Willkommen bei den offiziellen Oracle APEX-Tutorials von Hyand.  
+Willkommen bei den offiziellen Oracle APEX-Tutorials von HyPlus.  
 Hier findest du strukturierte Lernpfade für verschiedene APEX-Versionen – sowohl als **Online-Dokumentation** als auch als **Download-Pakete (ZIP)** für die Offline-Nutzung.
 
 ---
@@ -43,7 +43,7 @@ Jede Version hat eine eigene, strukturierte `README.md`, die dich durch alle Kap
 ## 👥 Über Hyand
 
 Die Tutorials werden bereitgestellt von  
-**[Hyand GmbH](https://www.hyand.com)** – ehemals MT AG  
+**[HyPlus](https://www.hyplus-group.com)**  
 📍 Experten für Oracle APEX, Datenbankentwicklung und digitale Prozesslösungen
 
 ---
@@ -51,6 +51,6 @@ Die Tutorials werden bereitgestellt von
 ## 📌 Lizenzhinweis
 
 Dieses Material ist ausschließlich zu **Trainings- und Demonstrationszwecken** gedacht.  
-Alle Inhalte sind urheberrechtlich geschützt durch die Hyand GmbH.
+Alle Inhalte sind urheberrechtlich geschützt durch die HyPlus Solutions GmbH.
 
 ---
