@@ -61,7 +61,7 @@ Dieses Tutorial bietet eine praxisnahe Einführung in Oracle APEX 24.2 – eine 
 ## 👥 Autor & Quelle
 
 Bereitgestellt von:  
-**[Hyand GmbH](https://www.hyand.com)**  
+**[HyPlus](https://www.hyplus-group.com)**  
 🔗 GitHub: [https://github.com/mt-ag/apex-tutorial](https://github.com/mt-ag/apex-tutorial)
 
 ---
