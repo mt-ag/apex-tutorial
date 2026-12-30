@@ -6,7 +6,7 @@
     - [1.2 Import des Skripts](#skriptimport)
     - [1.3 Datenmodellierung mittels Quick SQL](#datenmodellierung)
 - [2. Create App Wizard](#create)
-    - [Erstellen einer Anwendung](erstelleneineranwendung)
+    - [Erstellen einer Anwendung](#erstelleneineranwendung)
     - [Report](#report)
     - [Create Application](#createapplication)
     - [Run Page](#runpage)
@@ -24,9 +24,6 @@
     - [Erstellung der View](#charts-erstellung-der-view)
     - [Charts Region](#charts-region)
 - [7. Features für mobile Endgeräte](#features-fuer-mobile-endgeraete)
-    - [Reflow Report & Column Toggle Report](#reflow-report--column-toggle-report)
-        - [View erstellen](#mobile-view-erstellen)
-        - [Report erstellen](#mobile-report-erstellen)
     - [Progressive Web Apps](#progressive-web-apps)
     - [Persistent Authentication](#persistent-authentication)
 - [8. Cards Region](#cards-region)
@@ -49,7 +46,6 @@
     - [Plug-Ins](#pi-plug-ins)
         - [Plug-In importieren](#plug-in-importieren)
         - [Plugin einbinden](#plugin-einbinden)
-        - [Quality Assurance Plugin](#quality-assurance-plugin)
 - [13. REST Data Sources](#rest-data-sources)
     - [RESTful Service erstellen](#restful-service-erstellen)
     - [REST Data Source erstellen](#rest-data-source-erstellen)
@@ -143,7 +139,7 @@
 
 # Vorbereitung
 
-Herzlich Willkommen bei dem Workshop „Hands-On APEX“ der Hyand.
+Herzlich Willkommen bei dem Workshop „Hands-On APEX 24.1“ der Hyand Solutions.
 Bevor Sie mit der Bearbeitung dieses Tutorials beginnen können, müssen Sie einen Workspace auf den Servern von Oracle beantragen. Dies können Sie innerhalb weniger Minuten unter [apex.oracle.com](apex.oracle.com) erledigen.
 
 Falls Sie die Möglichkeit nutzen möchten, englischsprachige Tutorials zu bearbeiten, gibt es unter dem folgenden Link die Möglichkeit, dies zu tun. Klicken Sie einfach auf [https://apex.oracle.com/en/learn/tutorials/](https://apex.oracle.com/en/learn/tutorials/) und bearbeiten Sie die von APEX bereitgestellten Tutorials, wenn Sie noch einen größeren Einblick in die Welt von APEX erhalten möchten.  
@@ -166,31 +162,31 @@ Verwenden Sie das beigefügte SQL-Skript (**Skript.sql**), um die Daten wie im F
 
 - Navigieren Sie zum **SQL-Workshop**, indem Sie eine der zwei rot markierten Möglichkeiten wählen.
 
-![](../assets/Kapitel-01/Open_SQL_Workshop.jpg) 
+![](../assets/Kapitel-01/Open_SQL_Workshop.png) 
 
 - Wenn Sie sich im **SQL Workshop** befinden, klicken Sie dort auf **SQL Scripts**.
 
-![](../assets/Kapitel-01/Open_SQL_Skripts.jpg)
+![](../assets/Kapitel-01/Open_SQL_Skripts.png)
 
 - Klicken Sie nun auf **Upload**.
 
-![](../assets/Kapitel-01/SQL_Workshop_open_upload.jpg)
+![](../assets/Kapitel-01/SQL_Workshop_open_upload.png)
 
 - Wählen Sie das Skript **Skript.sql** aus, welches sich in dem Ordner **Kapitel-01** befindet. Laden Sie das Skript durch Klicken auf den Upload-Button hoch bzw. ziehen Sie es in das vorgesehene Feld.
 
-![](../assets/Kapitel-01/SQL_Workshop_upload_Skript.jpg)
+![](../assets/Kapitel-01/SQL_Workshop_upload_Skript.png)
 
 - Starten Sie das Skript, indem Sie auf den **Run**-Button drücken.
 
-![](../assets/Kapitel-01/SQL_Workshop_run_Skript_1.jpg)
+![](../assets/Kapitel-01/SQL_Workshop_run_Skript_1.png)
 
-- Klicken Sie auf **Run Now**.
+- Klicken Sie auf **Run**.
 
-![](../assets/Kapitel-01/SQL_Workshop_run_Skript_2.jpg)
+![](../assets/Kapitel-01/SQL_Workshop_run_Skript_2.png)
 
 - Nach dem erfolgreichen Import sollten Sie folgendes Ergebnis sehen:
 
-![](../assets/Kapitel-01/SQL_Workshop_result.jpg)
+![](../assets/Kapitel-01/SQL_Workshop_result.png)
 
 Es sollten jetzt alle Tabellen und Daten, welche für dieses Tutorial benötigt werden, in Ihrem Workspace vorhanden sein.  
 
@@ -198,6 +194,7 @@ Es sollten jetzt alle Tabellen und Daten, welche für dieses Tutorial benötigt 
 
 Eine weitere Möglichkeit, Datenmodelle ohne viel Aufwand anzulegen, bietet Quick SQL.  
 Wie das funktioniert, erfahren Sie in der <span style="color:red">**Aufgabe #14: Exkurs: Datenmodellierung mittels Quick SQL**</span>.
+
 
 # <a name="create"></a>2. Create App Wizard
 
@@ -209,21 +206,21 @@ In diesem Kapitel wird das Grundgerüst der Anwendung und die erste Seite erstel
 
 - Für die weiteren Aufgaben muss zunächst eine **Anwendung** erstellt werden. Öffnen Sie hierzu als erstes den **App Builder**. Der App Builder zeigt alle installierten Anwendungen an. Klicken Sie nun auf den Button **Create**.
 
-![](../assets/Kapitel-02/Open_Create_App_Wizard.jpg)
+![](../assets/Kapitel-02/Open_Create_App_Wizard.png)
 
 - Der Assistent zur Erstellung von Anwendungen wird gestartet. Klicken Sie auf Use Create App Wizard, um den Assistenten für eine neue Anwendung zu öffnen.
 
-![](../assets/Kapitel-02/Create_App_Wizard_1.jpg)
+![](../assets/Kapitel-02/Create_App_Wizard_1.png)
 
-- Geben Sie jetzt den Namen der Anwendung ein (z.B. Tutorial).
+- Geben Sie jetzt den Namen der Anwendung ein (z.B. Apex Tutorial).
 
-![](../assets/Kapitel-02/Create_App_Wizard_2.jpg)
+![](../assets/Kapitel-02/Create_App_Wizard_2.png)
 
 - Wenn gewünscht kann mit einem Klick auf den blauen Briefumschlag, links vom Namen, auch das Application Icon angepasst werden. Es öffnet sich ein Wizard, in dem ein Icon und eine Farbe ausgewählt oder ein eigenes Bild hochgeladen werden kann.
 
 - Im Assistenten können Sie direkt eine erste Seite in Ihrer Anwendung erstellen. Dazu klicken Sie auf das Plus oder auf Add Page.
 
-![](../assets/Kapitel-02/Create_App_Wizard_3.jpg)
+![](../assets/Kapitel-02/Create_App_Wizard_3.png)
 
 ## <a name="report"></a>2.2 Report
 
@@ -233,66 +230,64 @@ APEX unterscheidet zwischen dem klassischen und dem interaktiven Report. Der Unt
 
 - Nachdem Sie auf den Button geklickt haben, um eine Seite hinzuzufügen, öffnet sich ein neues Fenster mit einem Assistenten zur Erstellung der Seite. Dort wählen Sie **Interactive Report** aus.
 
-![](../assets/Kapitel-02/Interactive_Report_1.jpg)
+![](../assets/Kapitel-02/Interactive_Report_1.png)
 
 - Es folgen die Eigenschaften der Seite im nächsten Fenster. Als **Page Name** geben Sie ***STATES*** ein.
 -	Die Einstellungen **Table or View** und **Interactive Report** sind standardmäßig ausgewählt. Falls das nicht der Fall ist, wählen Sie diese bitte aus.
 -	Als nächstes klicken Sie auf das Dropdown-Menü rechts, um eine **Tabelle auszuwählen**, die im Interactive Report angezeigt werden soll. 
 
-![](../assets/Kapitel-02/Interactive_Report_2.jpg)
+![](../assets/Kapitel-02/Interactive_Report_2.png)
 
 - Es öffnet sich der **Search Dialog**, wo Sie die Tabelle ***STATES*** auswählen.
 - Setzen Sie das Häkchen für **Include Form** und klicken Sie anschließend auf den Button **Add Page**.
 
-![](../assets/Kapitel-02/Interactive_Report_3.jpg)
+![](../assets/Kapitel-02/Interactive_Report_3.png)
  
 ## <a name="createapplication"></a>2.3 Create Application
 
 - So sollte Ihr Create App Wizard jetzt aussehen. 
 
-![](../assets/Kapitel-02/Create_App_Wizard_4.jpg)
+![](../assets/Kapitel-02/Create_App_Wizard_4.png)
 
 - Setzen Sie nun das Häkchen für das Feature **„Install Progressive Web App“**. Mit diesem Feature können APEX Anwendungen auf mobilen Endgeräten installiert und als eigenständige Anwendung verwendet werden. Mehr dazu erfahren Sie in <span style="color:red">**Aufgabe #07: Features für mobile Endgeräte**</span>. 
 
-![](../assets/Kapitel-02/Create_App_Wizard_Features.jpg)
+![](../assets/Kapitel-02/Create_App_Wizard_Features.png)
 
 - Wenn Sie herunterscrollen, sehen Sie unter **Settings** die **Application ID**. Da Sie diese im weiteren Verlauf noch brauchen werden, ist es ratsam, sich diese zu notieren.  
 Bei der Application ID handelt es sich um eine eindeutige Nummer, über welche die Anwendung im Browser aufgerufen werden kann.
 
 - Nachdem Sie alle anderen Schritte absolviert haben, klicken Sie auf den **Create Application**-Button, um die Anwendung zu erstellen.
 
-![](../assets/Kapitel-02/Create_App_Wizard_Settings.jpg)
+![](../assets/Kapitel-02/Create_App_Wizard_Settings.png)
  
 ## <a name="runpage"></a> 2.4 Run Page
 
 Nachdem Sie die Anwendung erstellt haben, öffnet sich die Seitenübersicht Ihrer Anwendung. 
 Sie sehen fünf Seiten: **0 - Global Page - Desktop**, **1 - Home** und **9999 - Login Page** sind Standardseiten, die bei jeder Anwendung erstellt werden. Die Global Page ist eine Masterseite. Sämtliche Komponenten, die auf der Global Page angelegt werden, werden auf allen Seiten der Anwendung angezeigt. 
 Die Seiten **2 - STATES** und **3 - State** haben Sie eben über den Add Page – Assistenten erstellt.
-- Klicken Sie auf die markierte Schaltfläche, um die **Listenansicht** zu öffnen.
-
-![](../assets/Kapitel-02/App_Builder_Page_Overview.jpg)
 
 - Klicken Sie auf den **Run-Button** der ***STATES***-Seite, um die erstellte Seite anzusehen.
 
-![](../assets/Kapitel-02/App_Builder_Page_Overview_List.jpg)
+![](../assets/Kapitel-02/App_Builder_Page_Overview_List.png)
 
 - Es erscheint ein Login-Bildschirm, wo Sie sich mit Ihrem Username und Ihrem Password (selbe Zugangsdaten wie für den Workspace) anmelden.
 
-![](../assets/Kapitel-02/Login_Screen.jpg)
+![](../assets/Kapitel-02/Login_Screen.png)
 
 - Nach dem Login erscheint die Seite ***STATES*** mit einem Interactive Report.
 
-![](../assets/Kapitel-02/Page_2.jpg)
+![](../assets/Kapitel-02/Page_2.png)
 
 - Wenn Sie auf das **Stiftsymbol** in der linken Spalte klicken, öffnet sich ein modaler Dialog, in dem Sie die Daten ändern können.
 
-![](../assets/Kapitel-02/Modal_Dialog.jpg)
+![](../assets/Kapitel-02/Modal_Dialog.png)
 
 - Fürs Erste lassen wir die Inhalte so wie sie sind und schließen den modalen Dialog wieder (über den **Cancel**-Button oder das x oben in der Ecke).  
 
 - Wechseln Sie nun zurück in den Tab **App Builder**. 
 
-![](../assets/Kapitel-02/Navigationbar_Browser.jpg)
+![](../assets/Kapitel-02/Navigationbar_Browser.png)
+
 
 # <a name="views"></a>3. Zugriff auf Views statt auf Tabellen vornehmen
 
@@ -322,11 +317,11 @@ Der **Object Browser** ist in zwei Bereiche unterteilt. Auf der linken Seite wir
 
 - Navigieren Sie über das Dropdown-Menü **SQL Workshop** zu dem Eintrag **Object Browser**.   
 
-![](../assets/Kapitel-03/Object_Browser_1.jpg)  
+![](../assets/Kapitel-03/Object_Browser_1.png)  
 
 - Starten Sie den Assistenten zum Erstellen einer View. Öffnen Sie dazu das Dropdown-Menü über das + und klicken auf den Eintrag View.  
 
-![](../assets/Kapitel-03/Object_Browser_Add_View.jpg)  
+![](../assets/Kapitel-03/Object_Browser_Add_View.png)  
 
 Es öffnet sich ein Assistent zur Erstellung der View.    
 Nun müssen Sie den entsprechenden Code sowie einen Namen für die View hinterlegen. Um eine einheitliche Benennung über verschiedene Anwendungen hinweg zu erzielen, empfiehlt sich die Verwendung von Namenskonventionen.  
@@ -349,13 +344,13 @@ In diesem Fall setzt sich die Bezeichnung der View wie folgt zusammen:
 
 - Achten Sie beim Einfügen auf die Formatierung der Abfrage. Sollte Ihre Formatierung nicht wie gezeigt aussehen, formatieren Sie sie entsprechend.  
 
-![](../assets/Kapitel-03/Object_Browser_Create_View_1.jpg)
+![](../assets/Kapitel-03/Object_Browser_Create_View_1.png)
 
 - Abschließend klicken Sie auf den Button **Create View**.  
 
 - So sollte Ihre fertige View aussehen:  
 
-![](../assets/Kapitel-03/Object_Browser_Create_View_3.jpg)  
+![](../assets/Kapitel-03/Object_Browser_Create_View_3.png)  
 
 ## <a name="pageprocesses"></a>3.2 Page Processes
 **Page Processes** werden zu bestimmten, festgelegten Zeitpunkten ausgeführt, beispielsweise beim Aufrufen der Seite oder beim Speichern. Durch sie werden Aufrufe der Applikationslogik oder Datenbank-Operationen realisiert. Für die Verarbeitung eines Formulars sind in APEX zwei Prozesse verantwortlich: **Form – Initialization** und **Form – Automatic Row Processing (DML)**.  
@@ -366,48 +361,49 @@ Im Folgenden wird die erstellte View dem DML-Prozess zugeordnet und einige klein
 
 - Gehen Sie in den Page Designer, indem Sie oben in der Leiste auf den **App Builder** klicken, dann auf Ihre **Anwendung** und dann auf die Seite 3 - ***State***.  
 
-![](../assets/Kapitel-03/Page_Process_1.jpg)  
+![](../assets/Kapitel-03/Page_Process_1.png)  
   
 - Klicken Sie auf die Region **State** und ändern Sie den **Table Name** auf die eben erstellte View ***TUTO_P0003_VW***.  
 
-![](../assets/Kapitel-03/Page_Process_2.jpg)  
+![](../assets/Kapitel-03/Page_Process_2.png)  
+![](../assets/Kapitel-03/Page_Process_2_2.png)  
 
 - Klicken Sie nun auf den Reiter **Processing** (die beiden Pfeile links oben)  
 
-![](../assets/Kapitel-03/Page_Process_3.jpg)  
+![](../assets/Kapitel-03/Page_Process_3.png)  
 
 - Wählen Sie den Process **Process form State** aus, um das Processing anzupassen.  
 
-![](../assets/Kapitel-03/Page_Process_4.jpg)  
+![](../assets/Kapitel-03/Page_Process_4.png)  
 
-- Ändern Sie den **Target Type** auf ***Region Source***.  
+- Stellen Sie sicher, dass der **Target Type** auf ***Region Source*** steht.  
 
-![](../assets/Kapitel-03/Page_Process_5.jpg)  
+![](../assets/Kapitel-03/Page_Process_5.png)  
 
-Dies sorgt nun dafür, dass für das Processing die gleiche Quelle verwendet wird, wie für die Region. In unserem Fall ist das die eben erstellte View. 
-Wird in der Zukunft die Datenquelle der Region geändert, muss das Processing nicht mehr angepasst werden.   
+Dies sorgt dafür, dass für das Processing die gleiche Quelle verwendet wird, wie für die Region. In unserem Fall ist das die eben erstellte View. 
+Wird die Datenquelle der Region geändert, muss das Processing, anders als bei der Option ***Table/View***, nicht angepasst werden.   
 
 Wenn man in APEX Reports und Forms über den Wizard erstellt, werden die benötigten Standard-Processings (z.B. zum Einfügen oder Updaten von Daten) automatisiert erstellt.  
 
 - Gehen Sie danach wieder in den ersten Reiter **Rendering** mit der Übersicht der Elemente auf der Seite und klicken Sie unter State – Items auf **P3_STTS_ID**. Prüfen Sie, ob der **Type** ***Hidden*** ist. Wenn nicht, ändern Sie ihn entsprechend ab.   
 
-![](../assets/Kapitel-03/Page_Process_7.jpg)  
+![](../assets/Kapitel-03/Page_Process_7.png)  
 
 - Klicken Sie anschließend auf **Save**.   
 
-![](../assets/Kapitel-03/Page_Process_8.jpg)  
+![](../assets/Kapitel-03/Page_Process_8.png)  
 
 - Wechseln Sie zur Seite ***STATES***, indem Sie den **Dialog** in der **Breadcrumb-Leiste** aufrufen und dort die Seite 2 ***STATES*** auswählen.  
  
-![](../assets/Kapitel-03/Page_Process_9.jpg)  
+![](../assets/Kapitel-03/Page_Process_9.png)  
 
-- Im Page Designer klicken Sie im Bereich **States** unter Columns auf **STTS_UPDATED_BY** und setzen den **Type** auf ***Hidden Column***. Das gleiche wiederholen Sie für die Spalte **STTS_UPDATED_DD** und klicken anschließend auf **Save**. Nun werden die entsprechenden Spalten im Report ausgeblendet.  
+- Im Page Designer klicken Sie im Bereich **States** unter Columns auf **STTS_UPDATED_BY** und setzen den **Type** auf ***Hidden***. Das gleiche wiederholen Sie für die Spalte **STTS_UPDATED_DD** und klicken anschließend auf **Save**. Nun werden die entsprechenden Spalten im Report ausgeblendet.  
 
-![](../assets/Kapitel-03/Page_Process_10.jpg)  
+![](../assets/Kapitel-03/Page_Process_10.png)  
 
 - Wenn Sie jetzt die Anwendung im anderen Tab aktualisieren, können Sie Ihre Änderungen sehen.  
 
-![](../assets/Kapitel-03/Page_Process_11.jpg)
+![](../assets/Kapitel-03/Page_Process_11.png)
 
 
 # <a name="interactivegrid"></a>4. Interactive Grid
@@ -433,70 +429,70 @@ Dort geben Sie folgende Daten ein:
   from PRODUCT_INFO
   ```
 
-![](../assets/Kapitel-04/Interactive_Grid_01.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_01.png)
 
-- Klicken Sie anschließend auf den Button **Next** und dann auf **Create View**.
+- Klicken Sie anschließend auf den Button **Create View**.
 
 ## <a name="gridcreatepage"></a>4.2	Create Page
 - Öffnen Sie den **App Builder** über die Navigationsleiste, wählen Sie Ihre Anwendung aus und klicken Sie auf den Button **Create Page**. 
 
-![](../assets/Kapitel-04/Interactive_Grid_02.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_02.png)
 
 - Es startet der **Assistent** zum Erstellen einer **Seite**.  
 Wählen Sie den Seitentypen **Interactive Grid** aus. Der Wechsel zur nächsten Seite erfolgt automatisch, ansonsten klicken Sie auf den Button **Next**. 
 
-![](../assets/Kapitel-04/Interactive_Grid_03.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_03.png)
 
 - Geben Sie als **Page Number** ***21*** ein und als **Page Name** ***Product Info***.
 - Wählen Sie im Bereich Data Source die erstellte View zur *Product Info* als **Table / View** Name aus und aktivieren Sie nun die Bearbeitung im **Interactive Grid**, indem Sie **Editing Enabled** auf ***enabled*** stellen.  
 Dies ist besonders wichtig, damit die Spalte APEX$ROW_SELECTOR erstellt werden kann.
 - Öffnen Sie anschließend den Navigationsbereich.
 
-![](../assets/Kapitel-04/Interactive_Grid_04.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_04.png)
 
 - Deaktivieren Sie hier die Breadcrumb und klicken Sie anschließend auf den Button **Next**. 
 
-![](../assets/Kapitel-04/Interactive_Grid_05.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_05.png)
 
 - Wählen Sie die Spalte ***PRDT_INFO_ID (Number)*** als **Primary Key Column 1** aus.
 
-![](../assets/Kapitel-04/Interactive_Grid_06.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_06.png)
 
 - Klicken Sie abschließend auf den Button **Create Page**.
 
 - Die **Seite** mit dem **Interactive Grid** wurde erfolgreich erstellt. Starten Sie nun die **Seite**, indem Sie auf den **Run**-Button klicken
 
-![](../assets/Kapitel-04/Interactive_Grid_07.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_07.png)
 
 - Sie sehen nun das **Interactive Grid**. Zunächst bietet Ihnen das **Interactive Grid** einen Bericht über die bestehenden Daten. Über den Button **Add Row** können Sie einen neuen Datensatz direkt in dieser Tabelle anlegen.
 
 - Außerdem können Sie bestehende Datensätze editieren. Hierzu können Sie mit einem **Doppelklick** einen Eintrag auswählen, woraufhin der Cursor in dem entsprechenden Feld angezeigt wird. Wenn der Edit-Modus aktiviert ist, reicht auch ein einfacher Klick aus. Über den Button **Edit** lässt sich dieser Modus aktivieren bzw. deaktivieren.
 
-![](../assets/Kapitel-04/Interactive_Grid_08.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_08.png)
 
 - Die von Ihnen durchgeführten Änderungen finden zunächst nur in Ihrem Browser statt. Um die Änderungen zu speichern, klicken Sie auf den Button **Save**. Alternativ können Sie auch unerwünschte Änderungen widerrufen, indem Sie das **Dropdown-Menü** ***Actions*** öffnen und hier den Eintrag ***Refresh*** unter ***Data*** auswählen. So werden die ursprünglichen Daten aus der Datenbank erneut geladen.
 
-![](../assets/Kapitel-04/Interactive_Grid_09.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_09.png)
 
 - Des Weiteren steht Ihnen eine Detailansicht einzelner Datensätze zur Verfügung. Klicken Sie dafür auf den kleinen Button links neben einem Datensatz und wählen Sie den Eintrag ***Single Row View***. 
 
-![](../assets/Kapitel-04/Interactive_Grid_10.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_10.png)
 
-- Nun sehen Sie nur noch die Daten zum ausgewählten Datensatz. Über den Button **Report View** gelangen Sie wieder zurück zur Tabellenansicht.
+- Nun sehen Sie nur noch die Daten zum ausgewählten Datensatz. Über den Button **Grid View** gelangen Sie wieder zurück zur Tabellenansicht.
 
-![](../assets/Kapitel-04/Interactive_Grid_11.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_11.png)
 
 - Je nach Auflösung und Menge der angezeigten Spalten kann es passieren, dass horizontales Scrolling nötig wird
 
-![](../assets/Kapitel-04/Interactive_Grid_12.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_12.png)
 
 - Um dennoch den Überblick zu behalten, lassen sich Spalten fixieren. **Fixierte Spalten** bleiben bei horizontalem Scrollen stehen. Klicken Sie auf die **Spalte** ***Product Name*** und wählen das **Symbol** für ***Freeze*** aus.
 
-![](../assets/Kapitel-04/Interactive_Grid_13.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_13.png)
  
 - Nun wird die Spalte *Product Name* fixiert dargestellt und es bleibt auch bei horizontalem Scrolling ersichtlich, auf welches Produkt sich die übrigen Spalten beziehen.
 
-![](../assets/Kapitel-04/Interactive_Grid_14.jpg)
+![](../assets/Kapitel-04/Interactive_Grid_14.png)
 
 
 # <a name="master-detail-detail"></a>5. Master-Detail-Detail
@@ -565,29 +561,29 @@ Beim Auswählen eines Datensatzes ändern sich die Inhalte der Tabellen und man 
 ## <a name="erstellung-einer-master-detail-detail-seite"></a>5.2 Erstellung einer Master-Detail-Detail Seite
 - Öffnen Sie den **App Builder** über die Navigationsleiste, wählen Sie Ihre Anwendung aus und klicken Sie auf den Button **Create Page**.
 
-![](../assets/Kapitel-05/Master_Detail_01.jpg)
+![](../assets/Kapitel-05/Master_Detail_01.png)
 
 - Wählen Sie als Seitentypen **Master Detail** aus.
 
-![](../assets/Kapitel-05/Master_Detail_02.jpg)
+![](../assets/Kapitel-05/Master_Detail_02.png)
 
 - Wählen Sie als Bereichstypen **Stacked** aus.
 
-![](../assets/Kapitel-05/Master_Detail_03.jpg)
+![](../assets/Kapitel-05/Master_Detail_03.png)
 
 - Geben Sie als **Page Number** ***31*** ein und als **Page Name** ***Customer Orders***. 
 - Wählen Sie im Bereich Master Data Source zunächst die erstellte View für die Master Region als **Table / View** Name aus (*TUTO_P0031_4_VW*).
 - Öffnen Sie anschließend den Navigationsbereich.
 
-![](../assets/Kapitel-05/Master_Detail_04.jpg)
+![](../assets/Kapitel-05/Master_Detail_04.png)
 
 - Deaktivieren Sie hier die **Breadcrumb** und klicken Sie anschließend auf den Button **Next**. 
 
-![](../assets/Kapitel-05/Master_Detail_05.jpg)
+![](../assets/Kapitel-05/Master_Detail_05.png)
 
 - Wählen Sie als **Primary Key Column 1** die Spalte ***CTMR_ID (Number)*** und klicken Sie auf den Button **Next**.
 
-![](../assets/Kapitel-05/Master_Detail_06.jpg)
+![](../assets/Kapitel-05/Master_Detail_06.png)
 
 Eine Region ist ein Bereich auf einer Seite, der als Container für Inhalte dient. Diese Inhalte können z.B. Items oder Unterregionen sein. Regionen können verwendet werden, um Seitenelemente zu gruppieren. Jede Seite in APEX kann eine beliebige Anzahl von Regionen beinhalten. 
 
@@ -600,7 +596,7 @@ Eine Region ist ein Bereich auf einer Seite, der als Container für Inhalte dien
   | Table / View Name | View zur Tabelle Orders (*TUTO_P0031_1_VW*) |
   | | |
 
-![](../assets/Kapitel-05/Master_Detail_07.jpg)
+![](../assets/Kapitel-05/Master_Detail_07.png)
  
 - Klicken Sie anschließend auf den Button **Next**.
  
@@ -613,31 +609,31 @@ Eine Region ist ein Bereich auf einer Seite, der als Container für Inhalte dien
   | Detail Column | ORDR__CTMR_ID |
   | | |
 
-![](../assets/Kapitel-05/Master_Detail_08.jpg)
+![](../assets/Kapitel-05/Master_Detail_08.png)
 
 - Ihnen wird nun der **Page Designer** der **Seite** ***31*** angezeigt. Über den **Run**-Button können Sie Ihre soeben erstellte Seite betrachten.
 
-![](../assets/Kapitel-05/Master_Detail_09.jpg)
+![](../assets/Kapitel-05/Master_Detail_09.png)
 
 - Zur besseren Lesbarkeit der Spalten empfiehlt es sich, die **Spaltenüberschriften** anzupassen. Klicken Sie dazu auf die jeweiligen Spalten in den Interactive Grids (z.B. CTMR_FRST_NAME im Grid Customer Orders) und ändern Sie die Spaltenüberschrift bei Heading rechts in den Spalteneigenschaften. 
 
-![](../assets/Kapitel-05/Master_Detail_10.jpg)
+![](../assets/Kapitel-05/Master_Detail_10.png)
 
 - Wiederholen Sie den Vorgang für die weiteren Spalten. Über den **Run**-Button können Sie die veränderte Seite betrachten.
 
-![](../assets/Kapitel-05/Master_Detail_11.jpg)
+![](../assets/Kapitel-05/Master_Detail_11.png)
 
 - Da bisher jedoch lediglich eine **Master-Detail** Seite erstellt wurde, wird nun eine weitere **Detail-Region** benötigt. Klicken Sie mit der **rechten Maustaste** auf die **Region** ***Orders by Customer*** und wählen Sie den Eintrag **Create Region Below** aus. 
 
-![](../assets/Kapitel-05/Master_Detail_12.jpg)
+![](../assets/Kapitel-05/Master_Detail_12.png)
 
 - Ändern Sie anschließend den **Title** zu ***Items in Order*** und den **Type** zu ***Interactive Grid***. Ändern Sie anschließend unter Source den **Type** zu ***SQL Query***.
 
-![](../assets/Kapitel-05/Master_Detail_13.jpg)
+![](../assets/Kapitel-05/Master_Detail_13.png)
 
 - APEX markiert nun unter Source das Feld für die **SQL Query** rot. Hier muss eine entsprechende Query hinterlegt werden, um die Seite lauffähig zu speichern. Sie können entweder direkt in dem Feld tippen oder den Code Editor als modalen Dialog anzeigen lassen. Klicken Sie auf den Button über dem Feld, um den Code Editor aufzurufen.
 
-![](../assets/Kapitel-05/Master_Detail_14.jpg)
+![](../assets/Kapitel-05/Master_Detail_14.png)
 
 - Der Code Editor ermöglicht das komfortable Schreiben von SQL-Code und unterstützt den Entwickler mit Zusatzfunktionen wie z. B. Syntax Highlighting und der Validierung des Codes. Geben Sie folgenden Code in dem Code-Editor ein:
   ```sql
@@ -652,25 +648,25 @@ Eine Region ist ein Bereich auf einer Seite, der als Container für Inhalte dien
 
 - Klicken Sie anschließend auf den Button **OK**.
 
-![](../assets/Kapitel-05/Master_Detail_15.jpg)
+![](../assets/Kapitel-05/Master_Detail_15.png)
 
 - Wählen Sie bei **Master Detail** die Region ***Orders by Customer*** als Master Region aus.
 
-![](../assets/Kapitel-05/Master_Detail_16.jpg)
+![](../assets/Kapitel-05/Master_Detail_16.png)
 
 - Klicken Sie nun im linken Bereich des Page Designers in der Region **Items in Order** unter Columns auf die Spalte **ORDR_ITEM_ORDR_ID**. Wählen Sie anschließend im rechten Bereich die Spalte **ORDR_ID** als **Master Column** aus. Dadurch wird die Verknüpfung zwischen den zwei Regionen hergestellt. 
 
-![](../assets/Kapitel-05/Master_Detail_17.jpg)
+![](../assets/Kapitel-05/Master_Detail_17.png)
 
 - Speichern Sie die Änderungen, indem Sie den Button **Save** drücken. Alternativ können Sie direkt den Button **Run** klicken, um zu speichern und daraufhin die Seite aufzurufen.
 
 - Auf der von Ihnen erstellten Seite sind nun drei **Interactive Grids** zu sehen. Wählen Sie in der obersten Region einen beliebigen Eintrag (Kunden) aus.
 
-![](../assets/Kapitel-05/Master_Detail_18.jpg)
+![](../assets/Kapitel-05/Master_Detail_18.png)
 
 - In der mittleren Region werden nun alle Bestellungen dieses Kunden angezeigt. Wählen Sie auch hier einen beliebigen Eintrag (Bestellung) aus.
 
-![](../assets/Kapitel-05/Master_Detail_19.jpg)
+![](../assets/Kapitel-05/Master_Detail_19.png)
 
 In der untersten Region werden alle Artikel aus der ausgewählten Bestellung angezeigt. Auch wenn hier, wie in den oberen Regionen, ein **Interactive Grid** verwendet wird, ist standardmäßig der Edit-Modus nicht verfügbar, wenn das **Interactive Grid** ohne den Assistenten erstellt wurde. Außerdem wird dem Nutzer zwar die ID der bestellten Artikel aber nicht deren Artikelname angezeigt.  
 
@@ -678,20 +674,20 @@ Um dies zu ändern, wird das **Interactive Grid** in den nächsten Schritten ent
 
 - Öffnen Sie erneut den **Page Designer**. Wählen Sie den **Eintrag** ***Attributes*** bei der **Region** ***Items in Order***. Setzen Sie anschließend den Wert von **Enabled** in dem Bereich **Edit** auf ***Yes***. Dies aktiviert den **Edit-Modus** für das **Interactive Grid**.
 
-![](../assets/Kapitel-05/Master_Detail_20.jpg)
+![](../assets/Kapitel-05/Master_Detail_20.png)
 
 - Anschließend muss noch ein Primary Key für das Interactive Grid **Items in Order** festgelegt werden. Dazu klicken Sie auf die Column **ORDR_ITEM_ID** und setzen unter Source den **Primary Key** auf ***Yes***.
 
-![](../assets/Kapitel-05/Master_Detail_21.jpg)
+![](../assets/Kapitel-05/Master_Detail_21.png)
  
 - Wählen Sie nun die Spalte **ORDR_ITEM_PRDT_INFO_ID** bei der Region **Items in Order** aus. Ändern Sie den **Type** zu ***Select List***.  
 Eine Select List ist eine Auflistung von Daten, die es dem Benutzer ermöglicht, einen bestimmten Wert auszuwählen.
 
-![](../assets/Kapitel-05/Master_Detail_22.jpg)
+![](../assets/Kapitel-05/Master_Detail_22.png)
 
 - APEX meldet, dass eine *List of Values* hinterlegt werden muss. Wenn Sie oben auf das **Message Icon** klicken, erhalten Sie zusätzliche Informationen dazu. 
 
-![](../assets/Kapitel-05/Master_Detail_23.jpg)
+![](../assets/Kapitel-05/Master_Detail_23.png)
 
 - Ändern Sie den **Type** der *List of Values* zu ***SQL Query***.
 
@@ -699,7 +695,7 @@ Eine Select List ist eine Auflistung von Daten, die es dem Benutzer ermöglicht,
 
 Nun müssen Sie eine SQL Query hinterlegen. Hinweise zur Erstellung der korrekten Query erhalten Sie über den Reiter **Help**. 
 
-![](../assets/Kapitel-05/Master_Detail_24.jpg)
+![](../assets/Kapitel-05/Master_Detail_24.png)
 
 Hinterlegen Sie folgenden Code in dem Feld **SQL Query**:
 ```sql
@@ -708,11 +704,11 @@ select prdt_info_name as d,
 from TUTO_P0031_3_VW
 ```
 
-![](../assets/Kapitel-05/Master_Detail_25.jpg)
+![](../assets/Kapitel-05/Master_Detail_25.png)
 
 - Klicken Sie anschließend erst auf den Button **Save** und dann auf den Button **Run**, um die Seite zu speichern und auszuführen.
 
-![](../assets/Kapitel-05/Master_Detail_26.jpg)
+![](../assets/Kapitel-05/Master_Detail_26.png)
 
 Sie sehen nun, dass in der untersten **Region** statt der **ID** die zugehörigen **Namen** der Artikel angezeigt werden. Durch eine **Select List** lassen sich nun die entsprechenden Artikel auswählen und ändern. Geändert wurde lediglich das **angezeigte Element**.  
 APEX hinterlegt weiterhin in der Datenbank die **ID**. 
@@ -727,7 +723,7 @@ Die Felder der Spalte **State** im **Interactive Grid** können bislang über ei
   - TUTO_P0031_5_VW
     ```sql
     select STTS_ID,
-           STTS_ST
+           STTS_ST,
            STTS_STATE_NAME
       from STATES
     ```
@@ -745,83 +741,83 @@ Die Felder der Spalte **State** im **Interactive Grid** können bislang über ei
 
 - Wird nun ein Feld in der Spalte editiert, öffnet sich durch den **Pfeil**-Button rechts ein Auswahlmenü, das durch ein eigenes Eingabefeld nach Einträgen durchsucht werden kann.
 
-![](../assets/Kapitel-05/Master_Detail_27.jpg)
+![](../assets/Kapitel-05/Master_Detail_27.png)
 
-- APEX bietet weitere Optionen, um das Popupfenster anzupassen. Wechseln Sie zurück in den **Page Designer**, um einige von ihnen auszuprobieren. Ändern Sie von der Column **CTMR_STATE** die Einstellung **Display as** auf ***Modal Dialog***. Aktivieren Sie außerdem die Option **Search as You Type**. 
+- APEX bietet weitere Optionen, um das Popupfenster anzupassen. Wechseln Sie zurück in den **Page Designer**, um einige von ihnen auszuprobieren. Ändern Sie von der Column **CTMR_STATE** die Einstellung **Display as** auf ***Modal Dialog***. Aktivieren Sie außerdem die Option **Fetch on Search**. 
 
-![](../assets/Kapitel-05/Master_Detail_28.jpg)
+![](../assets/Kapitel-05/Master_Detail_28.png)
 
 - Speichern Sie und rufen Sie die Seite erneut auf.
 
 - Das Auswahlfenster öffnet sich nun in einem separaten, modalen Dialog, außerdem fällt der **Search**-Button weg. Stattdessen werden die Einträge direkt bei einer Eingabe in das Textfeld durchsucht.
 
-![](../assets/Kapitel-05/Master_Detail_29.jpg)
+![](../assets/Kapitel-05/Master_Detail_29.png)
 
 - Neben den gezeigten Anpassungen ist es außerdem möglich, die Auswahl mehrerer Einträge zu ermöglichen. Dies funktioniert über die Option **Multiple Values**. Die ausgewählten Werte werden dann wie unten gezeigt aneinandergereiht und können einzeln wieder gelöscht werden. Hierbei sollte jedoch immer beachtet werden, ob das Datenmodell mehrwertige Attribute unterstützt.
 
-![](../assets/Kapitel-05/Master_Detail_30.jpg)
+![](../assets/Kapitel-05/Master_Detail_30.png)
 
 - Weiterhin ist es möglich, Einträge als Tupel mit mehreren Attributen anzuzeigen. Hierfür muss die List of Values als **Shared Components** in der Anwendung hinterlegt sein.
 
 - Öffnen Sie den **App Builder**, wählen Sie Ihre Anwendung und klicken Sie auf **Shared Components**. 
 
-![](../assets/Kapitel-05/Master_Detail_31.jpg)
+![](../assets/Kapitel-05/Master_Detail_31.png)
 
 *Shared Components* sind allgemeine Elemente, die auf einer oder beliebig vielen Seiten einer Anwendung benutzt werden können.
 
 - Klicken Sie auf den Eintrag **List of Values**.
 
-![](../assets/Kapitel-05/Master_Detail_32.jpg)
+![](../assets/Kapitel-05/Master_Detail_32.png)
 
 - Sie sehen eine Auflistung der angelegten Listen. Klicken Sie **Create**, um eine neue List of Values anzulegen.
 
-![](../assets/Kapitel-05/Master_Detail_33.jpg)
+![](../assets/Kapitel-05/Master_Detail_33.png)
 
 - Wählen Sie die Option **From Scratch** und klicken Sie auf **Next**.
 
-![](../assets/Kapitel-05/Master_Detail_34.jpg)
+![](../assets/Kapitel-05/Master_Detail_34.png)
 
 - Geben Sie als Namen der Liste **States** ein und wählen Sie die Option **Dynamic**. Klicken Sie anschließend auf **Next**.
 
-![](../assets/Kapitel-05/Master_Detail_35.jpg)
+![](../assets/Kapitel-05/Master_Detail_35.png)
 
 - Wählen Sie die unter dem Punkt **Table/View Name** die zuvor erstellte View (*TUTO_P00031_5_VW*) aus und klicken Sie auf **Next**.
 
-![](../assets/Kapitel-05/Master_Detail_36.jpg)
+![](../assets/Kapitel-05/Master_Detail_36.png)
 
 - Wählen Sie sowohl als **Return Column** als auch als **Display Column** die Spalte ***STTS_ST*** aus und klicken Sie auf **Create**.
 
-![](../assets/Kapitel-05/Master_Detail_37.jpg)
+![](../assets/Kapitel-05/Master_Detail_37.png)
 
 - Um mehrere Spalten als angezeigte Spalten zu hinterlegen, sind nachträgliche Anpassungen an der List of Value notwendig. Klicken Sie dafür auf den zugehörigen Eintrag.
 
-![](../assets/Kapitel-05/Master_Detail_38.jpg)
+![](../assets/Kapitel-05/Master_Detail_38.png)
 
 - Klicken Sie auf den Button **Select Columns** im unteren Teil des Bildschirms.
 
-![](../assets/Kapitel-05/Master_Detail_39.jpg)
+![](../assets/Kapitel-05/Master_Detail_39.png)
 
 - Verschieben Sie im sich öffnenden Fenster den Eintrag zur Spalte **STTS_STATE_NAME** in das rechte Feld, indem Sie den Eintrag auswählen und auf die Pfeil-Schaltfläche in der Mitte klicken. Klicken Sie anschließend auf den Button **Update**.
 
-![](../assets/Kapitel-05/Master_Detail_40.jpg)
+![](../assets/Kapitel-05/Master_Detail_40.png)
 
 - Damit auch die bislang dargestellte Spalte STATE weiterhin sichtbar ist, geben Sie in der zugehörigen Zeile unter **Heading** ***State*** ein und ändern Sie die Optionen **Visible** und **Searchable** auf ***On*** bzw. ***Enabled***. Ändern Sie das Heading in der Zeile darunter auf **State Name**.
 
 - Klicken Sie abschließend den Button **Apply Changes** um die Änderungen zu speichern.
 
-![](../assets/Kapitel-05/Master_Detail_41.jpg)
+![](../assets/Kapitel-05/Master_Detail_41.png)
 
 - Klicken Sie auf die Schaltfläche mit dem **Stiftsymbol** und der Seitennummer **31**, um direkt in den **Page Designer** zurückzukehren.
 
-![](../assets/Kapitel-05/Master_Detail_42.jpg)
+![](../assets/Kapitel-05/Master_Detail_42.png)
 
 - Ändern Sie dort für die Region Customers in der Spalte **CTMR_STATE** den **Type** im Reiter List of Values in ***Shared Components*** und den Wert von **List of Values** in ***STATES***.
 
-![](../assets/Kapitel-05/Master_Detail_43.jpg)
+![](../assets/Kapitel-05/Master_Detail_43.png)
 
 - Speichern Sie die Seite und aktualisieren den Tab mit der geöffneten Anwendung. Im Dialogfenster werden nun zu jedem Eintrag die Attributwerte zu **State** und **State Name** angezeigt.
 
-![](../assets/Kapitel-05/Master_Detail_44.jpg)
+![](../assets/Kapitel-05/Master_Detail_44.png)
 
 
 # <a name="charts"></a>6. Charts
@@ -859,147 +855,83 @@ Ziel dieses Kapitels ist es, ein Chart zu erstellen, welches das Verhältnis der
 
 - **Breadcrumbs** können meist nach dem Anlegen gelöscht werden. Sie nehmen viel Platz ein und bringen i. d. R. keinen Mehrwert für den Endanwender. **Breadcrumbs** sind hierarchische Listen von Links und bieten eine hierarchische Navigation.
 
-- Klicken Sie mit der rechten Maustaste auf die *Breadcrumb* **TUTORIAL** und wählen Sie **Delete** aus. 
+- Klicken Sie mit der rechten Maustaste auf die *Breadcrumb* **Apex TUTORIAL** und wählen Sie **Delete** aus. 
 
-![](../assets/Kapitel-06/Charts_01.jpg)
+![](../assets/Kapitel-06/Charts_01.png)
 
 - Löschen Sie ebenfalls die Region **Page Navigation**.
 
-- Klicken Sie mit der rechten Maustaste auf den Eintrag **Components**. Wählen Sie hier **Create Region**.
+- Klicken Sie mit der rechten Maustaste auf den Eintrag **Body**. Wählen Sie hier **Create Region**.
 
-![](../assets/Kapitel-06/Charts_02.jpg)
+![](../assets/Kapitel-06/Charts_02.png)
 
 - Wählen Sie nun die von Ihnen erstellte Region aus und ändern Sie den **Title** zu ***Orders per Category*** und den **Type** zu ***Chart***.
 
-![](../assets/Kapitel-06/Charts_03.jpg)
+![](../assets/Kapitel-06/Charts_03.png)
 
 - Wählen Sie nun den Eintrag **NEW** unter Series aus und ändern Sie den **Titel** in ***Orders***. 
 - Unter Source wählen Sie als **Location** die Einstellung ***Local Database*** aus und geben als **Table Name** die soeben erstellte View (***TUTO_P0001_VW***).
 
-![](../assets/Kapitel-06/Charts_04.jpg)
+![](../assets/Kapitel-06/Charts_04.png)
 
 - Ändern Sie nun den Wert für **Label** zu der Spalte ***PRDT_INFO_CATEGORY*** und den Wert für **Value** zu der Spalte ***ORDR_TOTAL***.
 
-![](../assets/Kapitel-06/Charts_05.jpg)
+![](../assets/Kapitel-06/Charts_05.png)
 
 - Wechseln Sie nun bei Orders per Category zu in den Reiter **Attributes**. Ändern Sie den **Type** zu ***Pie***. Nun wird Ihr Diagramm als Kreisdiagramm dargestellt. Kreis/Kuchen-Diagramme sind Darstellungsformen für Teilwerte eines Ganzen in Form eines Kreises. Der gesamte Kreis steht für die Summe der einzelnen Kreissektoren. 
 
-![](../assets/Kapitel-06/Charts_06.jpg)
+![](../assets/Kapitel-06/Charts_06.png)
 
 - Klicken Sie anschließend auf den Button **Run**.
 
 - Sie sehen nun, dass auf Ihrer Startseite das Verhältnis der Käufe sortiert nach Kategorien angezeigt wird. 
 
-![](../assets/Kapitel-06/Charts_07.jpg)
+![](../assets/Kapitel-06/Charts_07.png)
 
 
 # <a name="features-fuer-mobile-endgeraete"></a>7. Features für mobile Endgeräte
-## <a name="reflow-report--column-toggle-report"></a>7.1 Reflow Report & Column Toggle Report
-Zwei Reporttypen, die dabei helfen, dass APEX Anwendungen auch auf mobilen Endgeräten angenehm genutzt werden können, sind der **Reflow Report** und der **Column Toggle** Report.
-
-Der Reflow Report zeigt Tabellenspalten vertikal an, wenn nicht genügend Platz vorhanden ist, um sie horizontal anzuzeigen. Der **Column Toggle** Report ermöglicht es, Spalten mit verschiedenen Prioritäten zu belegen. Dabei werden Spalten mit geringer Priorität schmaler angezeigt und früher ausgeblendet als Spalten mit einer hohen Priorität.
-
-### <a name="mobile-view-erstellen"></a>7.1.1 View erstellen
-- Für die Bearbeitung dieser Aufgabe wird eine **View** benötigt. 
-
-- Geben Sie Ihrer **View** den Namen ***TUTO_P0032_VW***:
-  ```sql
-  select o.ordr_id,
-         o.ordr_ctmr_id,
-         o.ordr_total,
-         o.ordr_dd,
-         o.ordr_user_name,
-         oi.ordr_item_id,
-         oi.ordr_item_prdt_info_id,
-         oi.ordr_item_unit_price,
-         oi.ordr_item_quantity,
-         p.prdt_info_name,
-         p.prdt_info_descr,
-         p.prdt_info_category,
-         p.prdt_info_avail,
-         p.prdt_info_list_price
-    from order_items oi
-    join product_info p
-      on oi.ordr_item_prdt_info_id = p.prdt_info_id
-    join orders o
-      on oi.ordr_item_ordr_id = o.ordr_id
-  ```
-
-### <a name="mobile-report-erstellen"></a>7.1.2 Report erstellen
-- Erstellen Sie eine neue Seite. Navigieren Sie dazu in den **App Builder** und klicken Sie dort auf **Create Page**. 
-- Wählen Sie als **Page Type** ***Interactive Report*** aus. 
-
-![](../assets/Kapitel-07/Features_01.jpg)
-
-- Geben Sie als **Page Number** ***32*** ein und als **Page Name** ***Customer Orders for Mobile***.
-- Wählen Sie als **Data Source** ***Local Database*** aus sowie als **Table / View Name** die von Ihnen erstellte View ***TUTO_P0032_VW***. 
-- Deaktivieren Sie im Bereich Navigation die *Breadcrumb* und klicken Sie auf **Create Page**.
-
-![](../assets/Kapitel-07/Features_02.jpg)
-
-- Im Page Designer wählen Sie anschließend auf der linken Seite Ihren Report ***Customer Orders for Mobile*** aus. Auf der rechten Seite können Sie den **Type** ändern. Wählen Sie zunächst die Einstellung ***Reflow Report*** aus und klicken auf den Button **Run**.
-
-![](../assets/Kapitel-07/Features_03.jpg)
-
-Die dargestellte Tabelle ist „responsive“, das heißt die Darstellung der Tabellenspalten passt sich automatisch der Bildschirmgröße des Endgeräts an.
-
-![](../assets/Kapitel-07/Features_04.jpg)
-
-Wenn Sie das Browserfenster zusammenschieben, verkleinert sich auch der Anzeigebereich der Webseite. Ab einer Breite des Anzeigebildschirms von ≤ 560 Pixeln werden die Tabellenspalten nicht mehr nebeneinander, sondern untereinander dargestellt. 
-
-![](../assets/Kapitel-07/Features_05.jpg)
-
-- Wechseln Sie zurück in den Page Designer und wählen Sie als **Type** jetzt ***Column Toggle Report*** aus und klicken Sie auf **Run**.
-
-![](../assets/Kapitel-07/Features_06.jpg)
-
-- In diesem Fall können Sie einstellen, welche Tabellenspalten angezeigt werden sollen. Klicken Sie dazu auf den Button **Columns** und wählen Sie die gewünschten Spalten aus.
-
-![](../assets/Kapitel-07/Features_07.jpg)
-
-Es handelt sich hierbei um eine temporäre personalisierte Einstellung der Tabellenspalten. Andere Nutzer sind von dieser Einstellung nicht betroffen. Die Einstellung bleibt über ein neu laden der Webseite ***nicht*** gespeichert.
- 
-
-## <a name="progressive-web-apps"></a>7.2 Progressive Web Apps
+## <a name="progressive-web-apps"></a>7.1 Progressive Web Apps
 Durch das Auswählen des Features „Install Progressive Web App“ beim Erstellen der Anwendung, kann diese nun als Desktopanwendung installiert werden.
 
 Progressive Webanwendungen sind schnellere Apps, da sie einen speziellen Browsercache nutzen, um Ressourcen effizienter zu speichern, wodurch Seiten schneller geladen werden.
 
-Wenn es sich um eine progressive Web App handelt, ist in der Navigationsleiste ein neuer Eintrag **Install App** zu sehen:
-
-![](../assets/Kapitel-07/Features_08.jpg)
-
-- Klicken Sie auf den Button **Install App**. Es erscheint ein Popup, indem Sie bestätigen, dass Sie die Anwendung installieren möchten.
-
-![](../assets/Kapitel-07/Features_09.jpg)
-
-Nachdem Installation abgeschlossen ist, öffnet sich die Anwendung in einem eigenen Fenster, unabhängig vom Browser, in dem Sie sich befinden. Unter Windows lassen sich - wie im nächsten Screenshot zu sehen - noch einige Anpassungen zur Installation vornehmen, z.B. eine Verknüpfung zur App auf dem Desktop.
-
-![](../assets/Kapitel-07/Features_10.jpg)
-
-Die Anwendung kann nun auch über das Startmenü gefunden und gestartet werden.
-
-Es können auch bestehende Anwendungen, die ab der APEX Version 21.2 erstellt wurden, in progressive Web Apps umgewandelt bzw. als solche genutzt werden. Hierzu müssen die folgenden Einstellungen angepasst werden:
+Hierzu müssen die folgenden Einstellungen angepasst werden:
 
 - Öffnen Sie die Seitenübersicht Ihrer Anwendung und klicken Sie auf **Edit Application Definition**.
 
-![](../assets/Kapitel-07/Features_11.jpg)
+![](../assets/Kapitel-07/Features_01.png)
 
 - Hier klicken Sie auf **Progressive Web App** und aktivieren die Option **Installable**. 
 
-![](../assets/Kapitel-07/Features_12.jpg)
+![](../assets/Kapitel-07/Features_02.png)
 
 Es öffnet sich ein Bereich mit weitern Einstellungen, die zum Anpassen des User Interface der Progressive Web App genutzt werden können.
 
-![](../assets/Kapitel-07/Features_13.jpg)
+![](../assets/Kapitel-07/Features_03.png)
 
 
-## <a name="persistent-authentication"></a>7.3 Persistent Authentication
+
+Wenn es sich um eine progressive Web App handelt, ist in der Navigationsleiste ein neuer Eintrag **Install App** zu sehen:
+
+![](../assets/Kapitel-07/Features_04.png)
+
+- Klicken Sie auf den Button **Install App**. Es erscheint ein Popup, indem Sie bestätigen, dass Sie die Anwendung installieren möchten.
+
+![](../assets/Kapitel-07/Features_05.png)
+
+Nachdem Installation abgeschlossen ist, öffnet sich die Anwendung in einem eigenen Fenster, unabhängig vom Browser, in dem Sie sich befinden. Unter Windows lassen sich - wie im nächsten Screenshot zu sehen - noch einige Anpassungen zur Installation vornehmen, z.B. eine Verknüpfung zur App auf dem Desktop.
+
+![](../assets/Kapitel-07/Features_06.png)
+
+Die Anwendung kann nun auch über das Startmenü gefunden und gestartet werden.
+
+
+
+
+## <a name="persistent-authentication"></a>7.2 Persistent Authentication
 Für Progressive Web Apps gibt es seit Version 23.1 von APEX eine neue Authentifizierungsmethode namens „Persistent Authentication“.
 
 Im Gegensatz zu normalen APEX Anwendungen, erscheint hier auf dem Login Bildschirm eine „**Remember me**“-Checkbox, diese ist nicht zu verwechseln mit „**Remember Username**“.
-
-![](../assets/Kapitel-07/Features_14.jpg)
 
 Wenn die Option „**Remember me**“ aktiviert ist, merkt APEX sich die Logindaten für einen gewissen Zeitraum (30 Tage). In dieser Zeit kann der Nutzer die gewünschte Seite aufrufen, ohne sich erneut anmelden zu müssen. Wenn eine Session abgelaufen ist, wird automatisch eine neue Session bereitgestellt.
 
@@ -1017,28 +949,27 @@ Für die Bearbeitung dieser Aufgabe wird eine **View** benötigt.
 **Query**:
 
 ```sql
-select prdt_info_id as product_id,
-       prdt_info_name as product_name,
-       prdt_info_descr as product_description,
-       prdt_info_category as category,
-       prdt_info_product_image as product_image,
-       prdt_info_list_price as list_price 
+select prdt_info_id,
+       prdt_info_name,
+       prdt_info_descr,
+       prdt_info_category,
+       prdt_info_product_image,
+       prdt_info_list_price
 from product_info
  ```
 
 ## <a name="cards-seite-erstellen"></a>8.2	Seite erstellen
 
-- Öffnen Sie den **App Builder** über die Navigationsleiste, wählen Sie Ihre Anwendung aus und klicken Sie auf den Button **Create Page**.  
-- Wählen Sie den Seitentypen **Report** aus.  
+- Öffnen Sie den **App Builder** über die Navigationsleiste, wählen Sie Ihre Anwendung aus und klicken Sie auf den Button **Create Page**.  .  
 - Wählen Sie den Bereichstypen **Cards** aus.  
 
-![](../assets/Kapitel-08/Cards_01.jpg)
+![](../assets/Kapitel-08/Cards_01.png)
 
-- Geben Sie als **Page Number *41*** und als **Page Name *Products*** ein. Klicken Sie anschließend auf den Button **Next**.  
+- Geben Sie als **Page Number *41*** und als **Page Name *Products*** ein.  
 - Wählen Sie die unter dem Punkt **Table/View Name** die zuvor erstellte View (TUTO_P0041_VW) aus.  
 - Deaktivieren Sie im Bereich **Navigation** die *Breadcrumb* und klicken Sie auf **Next**.  
 
-![](../assets/Kapitel-08/Cards_02.jpg) 
+![](../assets/Kapitel-08/Cards_02.png) 
 
 - Anschließend geben Sie die Attribute Ihrer Card an. Als Format zur Anordnung nehmen Sie **Grid**. Das sorgt dafür, dass die Karten in einem gleichmäßigen Raster angeordnet werden.   
 
@@ -1053,17 +984,17 @@ Nun müssen Sie noch angeben, welche Daten, wo in der Card angezeigt werden. Ein
   |**Badge Column** | PRDT_INFO_LIST_PRICE |
   |  |  |  
 
-![](../assets/Kapitel-08/Cards_03.jpg)  
+![](../assets/Kapitel-08/Cards_03.png)  
 
 - Klicken Sie auf **Run** und rufen Sie Ihre neu erstellte Seite auf.  
 
-![](../assets/Kapitel-08/Cards_04.jpg) 
+![](../assets/Kapitel-08/Cards_04.png) 
 
 Sie sehen, dass die Produkte nun in Form von Cards dargestellt werden. Der Title der Card ist der Produktname, im Body wird das Produkt kurz beschrieben. Die Initialen zeigen die Kategorie des Produkts an (z.B. AC für Accessoires) und in der Badge sehen Sie den Preis des Produkts.  
 
 Oben auf der Seite befindet sich eine Select List zur Auswahl, wie die Cards sortiert werden sollen. Um die angezeigten Namen der Sortierfelder anzupassen, wechseln Sie auf die Seite im Page Designer und navigieren zum Page Item **P41_ORDER_BY**. Rechts in den Eigenschaften des Page Items öffnen Sie die **Static Values** im Punkt **List of Values**. 
 
-![](../assets/Kapitel-08/Cards_05.jpg) 
+![](../assets/Kapitel-08/Cards_05.png) 
 
 Hier können SIe die angezeigten Sortierkriterien unter Display Value anpassen. Tragen Sie hier die folgenden Werte aus der linken Spalte ein und bestätigen mit **OK**.
 
@@ -1072,32 +1003,32 @@ Hier können SIe die angezeigten Sortierkriterien unter Display Value anpassen. 
   |Product Name | **PRDT_INFO_NAME** |
   |Product Description | **PRDT_INFO_DESCR** |
   |Product List Price | **PRDT_INFO_LIST_PRICE** |
-    |  |  | 
+  |  |  | 
 
-![](../assets/Kapitel-08/Cards_06.jpg) 
+![](../assets/Kapitel-08/Cards_06.png) 
 
 - Mit einem Klick auf **Run** können Sie sich die Veränderung auf der Seite anschauen.
 
-![](../assets/Kapitel-08/Cards_07.jpg) 
+![](../assets/Kapitel-08/Cards_07.png) 
  
 ## <a name="cards-mit-bild-erstellen"></a>8.3	Cards mit Bild erstellen
 
-In diesem Schritt werden Sie das Aussehen der Cards ändern und die Titelbilder der Filme anzeigen.  
+In diesem Schritt werden Sie das Aussehen der Cards ändern und die Titelbilder der Produkte anzeigen.  
 - Klicken Sie hierfür auf **Attributes** und scrollen Sie dann nach unten zu **Media**.  
 
 - Wählen Sie als **Source *BLOB Column*** und dann unter **BLOB_Column *PRDT_INFO_PRODUCT_IMAGE*** aus. 
 
-![](../assets/Kapitel-08/Cards_08.jpg)
+![](../assets/Kapitel-08/Cards_08.png)
 
 - Legen Sie außerdem ***PRDT_INFO_ID*** als **Primary Key Column 1** fest.  
 
-![](../assets/Kapitel-08/Cards_09.jpg)
+![](../assets/Kapitel-08/Cards_09.png)
 
 - Rufen Sie anschließend die Seite über den **Run**-Button auf.  
 
 - In den Cards werden nun zusätzlich die Produktbilder angezeigt. 
 
-![](../assets/Kapitel-08/Cards_10.jpg)
+![](../assets/Kapitel-08/Cards_10.png)
 
 
 # <a name="faceted-search"></a>9. Faceted Search
@@ -1128,29 +1059,27 @@ from product_info
 - Wählen Sie den Seitentypen **Component** aus.
 - Wählen Sie den Bereichstypen **Faceted Search** aus.
  
-![](../assets/Kapitel-09/Faceted_01.jpg) 
+![](../assets/Kapitel-09/Faceted_01.png) 
 
 - Geben Sie als **Page Number *51*** ein und als **Page Name *Product Search***. 
 - Wählen Sie die unter dem Punkt **Table/View Name** die zuvor erstellte View (TUTO_P0051_VW) aus.
 - Deaktivieren Sie im Bereich **Navigation** die *Breadcrumb* und klicken Sie auf **Next**.
 
-![](../assets/Kapitel-09/Faceted_02.jpg) 
+![](../assets/Kapitel-09/Faceted_02.png) 
   
 - Deaktivieren Sie im letzten Schritt alle Facets und klicken Sie auf den Button **Create Page**.
-
-![](../assets/Kapitel-09/Faceted_03.jpg) 
 
 - Rufen Sie anschließend die Seite über den **Run**-Button auf. 
 
 Die Daten werden im rechten Seitenbereich als **Classic Report** dargestellt. Links davon befindet sich die Such- bzw. Filterleiste, in der sich bislang nur ein Suchfeld befindet, mit dem nach bestimmten Daten gesucht werden kann. Im Folgenden sollen dort weitere Optionen in Form von Facets hinzugefügt werden.
 
-![](../assets/Kapitel-09/Faceted_04.jpg) 
+![](../assets/Kapitel-09/Faceted_04.png) 
 
 ## <a name="fs-create-facets"></a>9.3	Create Facets
 
 - Wechseln Sie zurück in den **Page Designer** und erstellen Sie ein neues **Facet**, indem Sie einen Rechtsklick auf den Eintrag **Facets** machen und anschließend **Create Facet** auswählen. 
 
-![](../assets/Kapitel-09/Faceted_05.jpg) 
+![](../assets/Kapitel-09/Faceted_05.png) 
 
 - Wählen Sie das Item aus und ändern Sie die folgenden Felder wie angegeben ab:
 
@@ -1165,17 +1094,17 @@ Die Daten werden im rechten Seitenbereich als **Classic Report** dargestellt. Li
 | SQL Query | select distinct prdt_info_category as d, <br> prdt_info_category as r <br> from TUTO_P0051_VW| 
 | | |
 
-![](../assets/Kapitel-09/Faceted_06.jpg) 
+![](../assets/Kapitel-09/Faceted_06.png) 
 
 Scrollen Sie weiter bis zum Abschnitt **Source**. Ändern Sie die Database Column auf **PRDT_INFO_CATEGORY**.
 
-![](../assets/Kapitel-09/Faceted_06a.jpg) 
+![](../assets/Kapitel-09/Faceted_06a.png) 
 
 - Starten Sie die **Seite**, indem Sie auf den **Run**-Button klicken.
 
 In der Faceted Search Region befindet sich jetzt ein neues Element mit drei Checkboxen. Durch diese können die angezeigten Daten rechts anhand der Werte in der Spalte *Category* dynamisch gefiltert werden.
 
-![](../assets/Kapitel-09/Faceted_07.jpg) 
+![](../assets/Kapitel-09/Faceted_07.png) 
 
 - Wechseln Sie wieder in den **Page Designer**, um ein neues **Facet** zu erstellen. Dieses modifizieren Sie nach den folgenden Vorgaben:
 
@@ -1192,21 +1121,21 @@ In der Faceted Search Region befindet sich jetzt ein neues Element mit drei Chec
   | Type | *Static Values* | 
   | | |
 
-![](../assets/Kapitel-09/Faceted_08.jpg) 
+![](../assets/Kapitel-09/Faceted_08.png) 
 
 - Zur Eingabe der **List of Values** – Werte klicken Sie auf die Schaltfläche neben **Static Values**. Daraufhin öffnet sich folgendes Fenster, in dem Sie die angegebenen Werte eintragen:
  
-![](../assets/Kapitel-09/Faceted_09.jpg) 
+![](../assets/Kapitel-09/Faceted_09.png) 
 
 - Setzen Sie unter **Source** die **Database Column** auf **PRDT_INFO_LIST_PRICE** und den **Data Type** für die Spalte **LIST_PRICE** auf ****NUMBER****.  
 
 - Speichern Sie und rufen Sie erneut die Seite auf. 
 
-![](../assets/Kapitel-09/Faceted_10.jpg) 
+![](../assets/Kapitel-09/Faceted_10.png) 
 
 Das neu erstellte Facet enthält wie auch das *Category-Facet* diverse Checkboxen, um die angezeigten Daten zu filtern. Darunter befinden sich zwei Eingabefelder, in die manuell Werte als Ober- und Untergrenze eingetragen werden können.
 
-![](../assets/Kapitel-09/Faceted_11.jpg) 
+![](../assets/Kapitel-09/Faceted_11.png)  
  
 
 # <a name="smart-filters"></a>10. Smart Filters
@@ -1230,27 +1159,25 @@ from product_info
 - Wählen Sie den Seitentypen **Component** aus.  
 - Wählen Sie den Bereichstypen **Smart Filters** aus.  
  
-![](../assets/Kapitel-10/Smart_01.jpg)  
+![](../assets/Kapitel-10/Smart_01.png)  
 
 - Geben Sie als **Page Number 91** ein und als **Page Name Product Filter**. 
 - Wählen Sie die unter dem Punkt **Table/View Name** die zuvor erstellte View (TUTO_P0091_VW) aus.  
 - Deaktivieren Sie im Bereich **Navigation** die *Breadcrumb* und klicken Sie auf **Next**.  
   
-![](../assets/Kapitel-10/Smart_02.jpg)  
+![](../assets/Kapitel-10/Smart_02.png)  
 
 - Deaktivieren Sie im letzten Schritt alle Filter und klicken Sie auf den Button **Create Page**.  
- 
-![](../assets/Kapitel-10/Smart_03.jpg)  
 
 - Rufen Sie anschließend die Seite über den **Run**-Button auf.  
 Die Daten werden als **Classic Report** dargestellt. Darüber befindet sich eine Suchleiste, unter welcher die Filter als Chips angezeigt werden, die im Folgenden hinzugefügt werden.  
 
-![](../assets/Kapitel-10/Smart_04.jpg)  
+![](../assets/Kapitel-10/Smart_04.png)  
  
 ## <a name="sf-create-filters"></a>10.3 Create Filters
 - Wechseln Sie zurück in den **Page Designer** und erstellen Sie einen neuen Filter, indem Sie einen Rechtsklick auf den Eintrag **Filters** machen und anschließend **Create Filter** auswählen.  
 
-![](../assets/Kapitel-10/Smart_05.jpg)  
+![](../assets/Kapitel-10/Smart_05.png)  
 
 - Wählen Sie das Item aus und ändern Sie die folgenden Felder wie angegeben ab:  
 
@@ -1266,7 +1193,7 @@ Die Daten werden als **Classic Report** dargestellt. Darüber befindet sich eine
 
 - Starten Sie die Seite, indem Sie auf den Run Button klicken.  
 
-![](../assets/Kapitel-10/Smart_06.jpg)  
+![](../assets/Kapitel-10/Smart_06.png)  
 
 Beim Klicken in die Suchleiste, erscheint der Filter *Product Name*. Wenn Sie auf den Filter klicken, werden alle Filteroptionen basierend auf den Werten der Spalte angezeigt. Klicken Sie auf den angezeigten Vorschlag, wird dieser als Filter in die Suchleiste übernommen.  
 
@@ -1275,19 +1202,19 @@ Beim Klicken in die Suchleiste, erscheint der Filter *Product Name*. Wenn Sie au
   | | |  
   |--|--|
   | **Identification** |
-  | Name | *P91_CATEGORY* |
+  | Name | *P91_PRDT_INFO_CATEGORY* |
   | Type | *Checkbox Group*|  
   | **Label**| *Category* |
   | **List of Values** |  |
   | Type | *Distinct Values* |
   | | |  
 
-![](../assets/Kapitel-10/Smart_07.jpg)  
+![](../assets/Kapitel-10/Smart_07.png)  
 
 - Speichern Sie und rufen Sie erneut die Seite auf.  
 Die erstellten Filter für *Product Name* und *Category* werden nun beim Klick in die Suchleiste angezeigt.  
 
-![](../assets/Kapitel-10/Smart_08.jpg)  
+![](../assets/Kapitel-10/Smart_08.png)  
 
 
 # <a name="optische-anpassungen"></a> 11. Optische Anpassungen
@@ -1299,103 +1226,95 @@ CSS-Code ermöglicht es Entwicklern, die gestalterischen Attribute von Seiten, R
 Sowohl für die Entwicklungsumgebung als auch für die fertige Anwendung lässt sich ein Dark-Mode aktivieren. Für letztere wird dieser in den Theme-Einstellungen der Anwendung festgelegt.
 - Öffnen Sie zunächst Ihre **Anwendung** aus dem APP Builder. Klicken Sie in der Leiste am unteren Bildschirmrand auf **Customize** und dann auf **Theme Roller**. Sollte die untere Leiste versteckt sein, bewegen Sie den Mauszeiger an den unteren Rand des Browsers. Über die Leiste können Sie das Theme ändern sowie weitere CSS-Anpassungen durchführen.  
 
-![](../assets/Kapitel-11/Optisch_01.jpg) 
+![](../assets/Kapitel-11/Optisch_01.png) 
 
 - Wählen Sie unter **Style** das Theme **Vita – Dark** und setzen Sie es als aktuelles Theme, indem sie auf den **Save** Button klicken.  
 
-![](../assets/Kapitel-11/Optisch_02.jpg) 
+![](../assets/Kapitel-11/Optisch_02.png) 
 
 Ihre erstellte Anwendung sollte nun wie folgt aussehen:  
 
-![](../assets/Kapitel-11/Optisch_03.jpg) 
+![](../assets/Kapitel-11/Optisch_03.png) 
  
 ## <a name="anpassung-des-login-screens"></a>11.2 Anpassung des Login-Screens
 Nach diesem Kapitel hat Ihr Login-Screen ein Hintergrundbild und sieht somit ansprechender aus.
 - Öffnen Sie zunächst den **App Builder** und klicken Sie anschließend auf die von Ihnen erstellte **Anwendung**. 
 - Klicken Sie auf die **Seite 9999 - *Login Page***. 
 
-![](../assets/Kapitel-11/Optisch_04.jpg) 
+![](../assets/Kapitel-11/Optisch_04.png) 
 
 Ein Template enthält alle Elemente, die Benutzer zum Erstellen eine Seite benötigen, inklusive von Beispielen zu den Elementen, damit Entwickler sehen können, wie die einzelnen Elemente zu verwenden sind. Immer wenn eine neue Seite in APEX angelegt wird, muss für diese ein Template ausgewählt werden. Entwickler haben die Möglichkeit, vorhandene Templates zu bearbeiten oder neue anzulegen.  
-- Wählen Sie die **Region TUTORIAL** aus. Ändern Sie dort den **Namen** zu ***Log In***. 
-
-![](../assets/Kapitel-11/Optisch_05.jpg) 
-
-- Wählen Sie das **Item *P9999_USERNAME*** aus. Löschen Sie den Wert des Feldes **Label** und ändern Sie den Wert für **Icon** zu **fa-user**.  
-- Wählen Sie das **Item *P9999_PASSWORD*** aus. Löschen Sie dort den Wert des Feldes **Label** und ändern Sie den Wert für **Icon** zu **fa-lock-password**.
+- Wählen Sie die **Region APEX Tutorial** aus. Ändern Sie dort den **Namen** zu ***Log In***. 
 - Abschließend speichern Sie die Seite.
 
-![](../assets/Kapitel-11/Optisch_06.jpg) 
+![](../assets/Kapitel-11/Optisch_05.png) 
 
 - Das Application Icon kann in den ***Shared Components*** geändert werden. 
 
-![](../assets/Kapitel-11/Optisch_07.jpg) 
+![](../assets/Kapitel-11/Optisch_07.png) 
 
 - Klicken Sie unter **User Interface** auf den Eintrag ***User Interfaces Attributes***.
 
-![](../assets/Kapitel-11/Optisch_08.jpg)  
+![](../assets/Kapitel-11/Optisch_08.png)  
 
 - Klicken Sie hier auf ***Change Icon***.
 
-![](../assets/Kapitel-11/Optisch_09.jpg) 
+![](../assets/Kapitel-11/Optisch_09.png) 
 
 - Hier können Sie ein eigenes Logo hochladen oder eins von den vorhanden auswählen. Ebenfalls können Sie hier die Farbe des Logos bestimme. Wählen Sie beispielsweise das ***APEX Icon in blau*** und klicken anschließend ***Save Icon***.  
 
-![](../assets/Kapitel-11/Optisch_10.jpg)  
+![](../assets/Kapitel-11/Optisch_10.png)  
 
-Sie können nun die getätigten Veränderungen auf Ihrer Seite sehen. Die Region wird mit einem anderen Template dargestellt und die Felder Username und Password werden mit einem Icon und einem Platzhalter dargestellt. 
+- Sie können nun die getätigten Veränderungen auf Ihrer Seite sehen.
+- Über dem Titel der Region wird ein Icon angezeigt, das die Identifikation der Anwendung unterstützen kann. 
 
-Außerdem wird über dem Titel der Region ein Icon angezeigt, das die Identifikation der Anwendung unterstützen kann. 
-
-![](../assets/Kapitel-11/Optisch_11.jpg)  
+![](../assets/Kapitel-11/Optisch_11.png)  
 
 - Das Hintergrundbild für die Login Seite muss als nächstes in der Anwendung hochgeladen werden. Klicken sie hierzu wieder auf ***Shared Components***.  
 - Klicken Sie dann unter **Files** auf den Eintrag ***Static Application Files***.
 
-![](../assets/Kapitel-11/Optisch_12.jpg)  
+![](../assets/Kapitel-11/Optisch_12.png)  
 
 Unter den Static Application Files können Sie Ihre eigenen Dateien hochladen und verwalten. Dies bietet sich besonders bei Bildern, CSS- und JavaScript-Dateien an. Dateien unter Static Application Files werden bei Anwendungsexporten mit exportiert. 
 - Klicken Sie auf den Button **Create File**. 
 
-![](../assets/Kapitel-11/Optisch_13.jpg)
+![](../assets/Kapitel-11/Optisch_13.png)
 
-- **Directory** stellt in Textform den Ordnerpfad zu Ihrer Datei dar. Geben Sie hier ***img*** ein, damit Ihre Datei in den **Ordner *img*** geladen wird. Laden Sie die Datei background.jpg in dem Feld **Content** hoch. Klicken Sie anschließend auf **Create**.  
+- **Directory** stellt in Textform den Ordnerpfad zu Ihrer Datei dar. Geben Sie hier ***img*** ein, damit Ihre Datei in den **Ordner *img*** geladen wird. Laden Sie die Datei background.png in dem Feld **Content** hoch. Klicken Sie anschließend auf **Create**.  
 
-![](../assets/Kapitel-11/Optisch_14.jpg)  
-
-- Ihre hochgeladene Datei wird nun angezeigt. 
-Klicken Sie anschließend auf den **Edit Page 9999** Button in der **Breadcrumb Leiste**, um direkt in den Page Designer zur Login Page zu kommen. 
-
-![](../assets/Kapitel-11/Optisch_15.jpg)
+![](../assets/Kapitel-11/Optisch_14.png)  
 
 - Ihre hochgeladene Datei wird nun angezeigt. 
 Klicken Sie anschließend auf den **Edit Page 9999** Button in der **Breadcrumb Leiste**, um direkt in den Page Designer zur Login Page zu kommen. 
+
+![](../assets/Kapitel-11/Optisch_15.png)
+
 - Fügen Sie als nächstes eine **Static Content Region** zur Position **Background Image** hinzu und nennen diese Image.
 
-![](../assets/Kapitel-11/Optisch_16.jpg)
+![](../assets/Kapitel-11/Optisch_16.png)
 
-- Ändern Sie das **Template** der Region zu **Image**. Zuletzt muss noch die **File URL** vom zuvor hochgeladen Image angegeben werden. Geben Sie hier bitte **#APP_FILES#img/background.jpg** ein.
+- Ändern Sie das **Template** der Region zu **Image**. Zuletzt muss noch die **File URL** vom zuvor hochgeladen Image angegeben werden. Geben Sie hier bitte **#APP_FILES#img/background.png** ein.
 
-![](../assets/Kapitel-11/Optisch_17.jpg)
+![](../assets/Kapitel-11/Optisch_17.png)
 
-- Im Folgenden wird zusätzlicher **CSS-Code** verwendet, um die **Region *Log In*** transparent darzustellen. Klicken Sie links auf den Eintrag **Page 9999: Login Page** und wählen Sie rechts bei den Seiteneigenschaften unter **CSS** das Feld **Inline**.
-
-![](../assets/Kapitel-11/Optisch_18.jpg)
-
-- Klicken Sie auf das **Icon** rechts über dem Feld, um den Code Editor zu starten. Geben Sie dort die folgenden CSS-Vorgaben ein:
- ```css
-.t-Login-region {
-    opacity: 0.9;
-}
- ```  
-
-![](../assets/Kapitel-11/Optisch_19.jpg)  
 
 - Klicken Sie auf den Button **Save and Run Page**, um sich die überarbeitete Seite anzuschauen. 
 Sie sehen nun die von Ihnen getätigten Änderungen. 
 
-![](../assets/Kapitel-11/Optisch_20.jpg) 
+![](../assets/Kapitel-11/Optisch_18.png)
+ 
 
+# <a name="plug-ins"></a>12. Plug-Ins
+
+## <a name="pi-einleitung"></a>12.1 Einleitung
+
+Plug-Ins sind Erweiterungen und ermöglichen es, APEX um benutzerdefinierte Elementtypen, Regionstypen, Prozesse und dynamische Aktionen zu erweitern. Komponenten, die auf Plug-Ins basieren, werden ähnlich wie die Standard APEX-Komponenten erstellt und gepflegt. Mit Plug-Ins können Entwickler angepasste Komponenten erstellen, um die Funktionalität, das Erscheinungsbild und die Benutzerfreundlichkeit Ihrer Anwendungen zu verbessern.  
+
+Plug-Ins können dabei helfen, die Anwendung benutzerfreundlicher zu gestalten und Extras hinzuzufügen. Im Rahmen dieser Aufgabe werden zwei Plug-Ins eingebaut.  
+Im Folgenden werden Sie Plug-Ins in Ihre Anwendung einbinden.  
+
+>Weitere Plug-Ins außer die hier erwähnten finden Sie z.B. auf apex.world:  
+[https://apex.world/ords/f?p=100:700](https://apex.world/ords/f?p=100:700)
 
 # <a name="plug-ins"></a>12. Plug-Ins
 
@@ -1424,41 +1343,41 @@ Das Plug-In muss zunächst heruntergeladen und entpackt werden.
 
 - Klicken Sie unter **Other Components** auf **Plug-Ins**.  
 
-![](../assets/Kapitel-12/Plugins_01.jpg) 
+![](../assets/Kapitel-12/Plugins_01.png) 
 
 - Klicken Sie auf **Import**.  
 
-![](../assets/Kapitel-12/Plugins_02.jpg) 
+![](../assets/Kapitel-12/Plugins_02.png) 
 
 - Laden Sie das Plug-In hoch. Es sollte in dem Ordner liegen, in welchen Sie das Plug-In entpackt haben:   
 **…source\dynamic_action_plugin_de_danielh_apextooltip.sql**.
 
   Ziehen Sie diese Datei per **Drag and Drop** in das entsprechend Feld. Wählen Sie **Plug-in** als **File Type** und klicken Sie anschließend auf **Next**.  
   
-![](../assets/Kapitel-12/Plugins_03.jpg)  
+![](../assets/Kapitel-12/Plugins_03.png)  
 
 
 - Klicken Sie erneut auf **Next**.  
  
 
-![](../assets/Kapitel-12/Plugins_04.jpg)
+![](../assets/Kapitel-12/Plugins_04.png)
 
 
 - Wählen Sie die Applikation aus, mit der Sie dieses Tutorial durchführen und klicken Sie auf **Install Plug-In**.  
 
-![](../assets/Kapitel-12/Plugins_05.jpg)
+![](../assets/Kapitel-12/Plugins_05.png)
 
 ### <a name="plugin-einbinden"></a>12.2.2	Plugin einbinden
 
 - Das Plug-In wurde nun installiert. Klicken Sie auf Ihre Applikation, um zurück zu gelangen. 
 
-![](../assets/Kapitel-12/Plugins_06.jpg)  
+![](../assets/Kapitel-12/Plugins_06.png)  
 
 - Wählen Sie die Seite 2 - **STATES** aus.  
 
 - Klicken Sie auf **Dynamic Actions** (Blitz-Symbol) und klicken Sie mit der **rechten Maustaste** unter **Page Load** auf **Create Dynamic Action**.  
 
-![](../assets/Kapitel-12/Plugins_07.jpg)
+![](../assets/Kapitel-12/Plugins_07.png)
 
 Dynamic Actions ermöglichen es Entwicklern, clientseitiges Verhalten ohne JavaScript festzulegen. Mit dem Assistenten zum Erstellen kann festgelegt werden, wann bestimmte Aktionen ausgeführt werden sollen und welche Elemente von diesen Aktionen betroffen sind.  
 - Ändern Sie den Namen der Dynamic Action zu **Tooltip** und klicken Sie anschließend auf **Show**.  
@@ -1476,66 +1395,14 @@ Dynamic Actions ermöglichen es Entwicklern, clientseitiges Verhalten ohne JavaS
   | Button  |  *CREATE* |
   | | |
 
-![](../assets/Kapitel-12/Plugins_08.jpg)
+![](../assets/Kapitel-12/Plugins_08.png)
 
 - Starten Sie nun über den **Run** Button die Anwendung.  
 - Wenn Sie nun mit der Maus über den Create Button fahren (hovern), wird der Tooltip eingeblendet.  
 
-![](../assets/Kapitel-12/Plugins_09.jpg)
+![](../assets/Kapitel-12/Plugins_09.png)
 
 Es gibt noch viele weitere Einstellungen bzw. **Plug-In Settings**, die Sie wie oben beschrieben, beliebig verwenden können. Probieren Sie gerne einige davon aus.
-
-### <a name="quality-assurance-plugin"></a>12.2.3	Quality Assurance Plugin 
-
-- Gehen Sie wie in 12.2.1 beschrieben vor, um ein weiteres Plug-In zu installieren. 
-Das Plug-In ermöglicht es, Entwicklungsvorgaben zu definieren und zeigt anschließend Verstöße hiergegen automatisch auf der jeweiligen Seite an.  
-
-> Das Plug-In können Sie hier herunterladen: 
-[https://github.com/mt-ag/apex-qa-plugin/archive/master.zip](https://github.com/mt-ag/apex-qa-plugin/archive/master.zip)  
-
-- Importieren Sie das Plugin. Es sollte dann in dem Ordner liegen, in welchen Sie das Plug-In entpackt haben: 
-**…src\APEX\region_type_plugin_com_mtag_olemm_qa_region.sql**
-
-- Zusätzlich müssen für das Plug-In mithilfe eines SQL-Skriptes Datenbankobjekte erzeugt werden. Dazu klicken Sie unter **SQL Workshop** auf **SQL-Scripts**. Klicken Sie dort auf den **Upload** Button   
-
-![](../assets/Kapitel-12/Plugins_10.jpg)
-
-- Laden Sie die Datei **…\src\plugin_qa_install.sql** aus dem Plug-in Ordner hoch.  
-
-![](../assets/Kapitel-12/Plugins_11.jpg)  
-
-- Mit dem **Run** Button und dem anschließendem **Run Now** kann das Skript nun ausgeführt werden.  
-
-![](../assets/Kapitel-12/Plugins_12.jpg)  
-
-![](../assets/Kapitel-12/Plugins_13.jpg)  
-
-- Über den **App Builder** können Sie nun zurück in die Anwendung navigieren und **Page 0** (Global Page – Desktop) aufrufen.  
-
-- Legen Sie per Rechtsklick auf den Reiter **Components** mit **Create Region** eine neue Region an.
-
-![](../assets/Kapitel-12/Plugins_14.jpg)  
-
-- Ändern Sie nun die folgenden Felder und drücken Sie dann auf Save:
-  | | |  
-  |--|--|
-  | **Identification** |
-  | Title | **QA** |
-  | Type | **Quality Assurance – Region [Plug-In]**|  
-  | | |
-
-![](../assets/Kapitel-12/Plugins_15.jpg)
-
-Da diese Region auf der **Global Page – 0** angelegt wurde, wird nun auf jeder Seite der Anwendung diese Region angezeigt.
-
-Damit das Plug-In Verstöße gegen die Guidelines anzeigen kann, müssen diese definiert werden. Beim Download des **Plug-Ins** werden bereits einige Beispielregeln mitgeliefert. 
-- Wie zuvor muss nun über den **SQL Workshop** ein **SQL-Skript** hochgeladen und eingespielt werden. Das Skript finden Sie unter: **…src\DML\plugin_qa_rules.sql**
- 
-- Wenn Sie nun in die Anwendung wechseln und eine Seite aufrufen, werden am Ende der Seite in der Region QS die Regelverstöße angezeigt.  
-
-![](../assets/Kapitel-12/Plugins_16.jpg)  
-
-Für eigene Projekte können Sie Ihre individuellen Regeln für dieses Plug-In definieren und so für die Einhaltung der Vorgaben sorgen.
 
 
 # <a name="rest-data-sources"></a>13. REST Data Sources
@@ -1768,7 +1635,7 @@ Mit Quick SQL können Datenmodelle schnell entworfen werden, indem eine **Markdo
 
 - Klicken Sie oben rechts auf **Quick SQL**.
 
-![](../assets/Kapitel-14/Exkurs_01.jpg)
+![](../assets/Kapitel-14/Exkurs_01.png)
  
 - Auf der folgenden Seite geben Sie im linken Textbereich folgenden **Quick SQL-Code** ein:
 
@@ -1784,45 +1651,45 @@ SALARIES /insert 5
 
 - Der Code wird automatisch in SQL-Code übersetzt. Im rechten Textbereich wird der erzeugte SQL-Code angezeigt. 
 
-![](../assets/Kapitel-14/Exkurs_02.jpg)
+![](../assets/Kapitel-14/Exkurs_02.png)
 
 - Klicken Sie auf **Save SQL Script**, um den Code zu speichern. 
 - Es öffnet sich ein Fenster, in dem Sie einen Namen für das Skript vergeben müssen. Benennen Sie das **Skript** als ***salaries*** und klicken Sie danach auf **Save Script**. 
 
-![](../assets/Kapitel-14/Exkurs_03.jpg)
+![](../assets/Kapitel-14/Exkurs_03.png)
 
 - Klicken Sie anschließend auf **Review and Run**. 
 
-![](../assets/Kapitel-14/Exkurs_04.jpg)
+![](../assets/Kapitel-14/Exkurs_04.png)
 
 - Sie sehen eine Vorschau Ihres SQL-Codes. Starten Sie das Skript, indem Sie auf den Button **Run** klicken. 
 
-![](../assets/Kapitel-14/Exkurs_05.jpg)
+![](../assets/Kapitel-14/Exkurs_05.png)
 
 - Klicken Sie auf **Run Now**.  
 
-![](../assets/Kapitel-14/Exkurs_06.jpg) 
+![](../assets/Kapitel-14/Exkurs_06.png) 
  
 - Nach dem erfolgreichen Import sollten Sie folgende Ausgabe sehen:
 
-![](../assets/Kapitel-14/Exkurs_07.jpg)
+![](../assets/Kapitel-14/Exkurs_07.png)
  
 ## <a name="ex-erstellung-eines-interactive-reports"></a>14.2 Erstellung eines Interactive Reports
 
 Zur Visualisierung der eben erstellten Daten legen Sie in dieser Aufgabe einen Interactive Report an.
 - Dazu gehen Sie wieder in den **App Builder**, dann auf Ihre **Anwendung** und anschließend klicken Sie auf **Create Page** und wählen **Interactive Report** aus.
 
-![](../assets/Kapitel-14/Exkurs_08.jpg) 
+![](../assets/Kapitel-14/Exkurs_08.png) 
  
 - Im folgenden Fenster geben Sie als **Page Number *71*** und bei **Page Name *Salaries*** ein.
 - Als **Table / View Name** wählen Sie ***SALARIES*** aus.
 - Deaktivieren Sie im Bereich Navigation die *Breadcrumb* und klicken auf **Create Page**.
 
-![](../assets/Kapitel-14/Exkurs_09.jpg) 
+![](../assets/Kapitel-14/Exkurs_09.png) 
 
 - Der Page Designer öffnet sich. Wenn Sie auf **Run** klicken, wird die Seite geladen und Sie sehen den Report, den Sie eben per Quick SQL angelegt haben.
 
-![](../assets/Kapitel-14/Exkurs_10.jpg)
+![](../assets/Kapitel-14/Exkurs_10.png)
 
 ## <a name="beispieldaten-mittels-data-generator-generieren"></a>14.3 Beispieldaten mittels Data Generator generieren
 
@@ -1830,48 +1697,49 @@ Verwenden Sie das Dienstprogramm Data Generator, um **Blueprints** zu erstellen 
 - Navigieren Sie auf **SQL Workshop** und klicken Sie anschließend auf **Utilities**.
 - Klicken Sie dann auf **Data Generator**.
 
-![](../assets/Kapitel-14/Exkurs_11.jpg)
+![](../assets/Kapitel-14/Exkurs_11.png)
 
 - Klicken Sie hier auf **Create Blueprint**.
 
-![](../assets/Kapitel-14/Exkurs_12.jpg)
+![](../assets/Kapitel-14/Exkurs_12.png)
 
 - Im nächsten Schritt wählen Sie **Use Existing** Tables, um Beispieldaten in einer bereits bestehenden Tabelle einzufügen.
 
-![](../assets/Kapitel-14/Exkurs_13.jpg)
+![](../assets/Kapitel-14/Exkurs_13.png)
 
 - Im nächsten Schritt wählen geben Sie dem *Blueprint* den Namen **Salaries Blueprint**, und wählen die zuvor erstellte Tabelle **Salaries** aus. Abschließend klicken Sie auf **Create Blueprint**.
 
-![](../assets/Kapitel-14/Exkurs_14.jpg) 
+![](../assets/Kapitel-14/Exkurs_14.png) 
 
 - Jetzt werden Sie automatisch zum Blueprint Designer weitergeleitet. Von hier aus können Sie definieren was für Beispieldaten generiert werden sollen.
 - Wählen Sie für **SARY_EMPLOYEE_NAME** den Data Source Built-In und den **Built-In** Typen **Last Name**. Da keine null Werte eingefügt werden sollen muss noch **required** gesetzt werden. Zuletzt muss Maximum Length laut der Tabellenvorgabe mit varchar(9) auf **9** gesetzt werden.
 
-![](../assets/Kapitel-14/Exkurs_15.jpg) 
+![](../assets/Kapitel-14/Exkurs_15.png) 
  
 - Wählen Sie für **SARY_SALARY** den Data Source **Built-In** und den Built-In Typen **Number** (nach number.random suchen). Als Minimum Value geben wir **500** vor und als Maximum Value **4000**. Da auch hier keine null Werte eingefügt werden sollen muss auch hier noch **required** gesetzt werden.
 
-![](../assets/Kapitel-14/Exkurs_16.jpg)
+![](../assets/Kapitel-14/Exkurs_16.png)
 
 - Der Blueprint für die Beispieldaten wäre jetzt fertig konfiguriert. Speichern Sie diesen zunächst, indem Sie auf **Save** klicken. 
 
-![](../assets/Kapitel-14/Exkurs_17.jpg)
+![](../assets/Kapitel-14/Exkurs_17.png)
 
 - Klicken Sie nun auf **Preview Data** um eine Vorschau der generierten Daten zu erhalten.
 
-![](../assets/Kapitel-14/Exkurs_18.jpg)
+![](../assets/Kapitel-14/Exkurs_18.png)
 
 - Um die Beispieldaten final zu generieren, klicken Sie als nächstes auf **Generate Data**.
 
-![](../assets/Kapitel-14/Exkurs_19.jpg)
+![](../assets/Kapitel-14/Exkurs_19.png)
 
 - Wählen Sie hier **Insert into Database** und die Insert Method Insert Into um die Daten direkt in die Datenbanktabelle einzufügen. Anschließend klicken Sie auf **Insert Data**.
  
-![](../assets/Kapitel-14/Exkurs_20.jpg)
+![](../assets/Kapitel-14/Exkurs_20.png)
  
 - Um das Ergebnis des Inserts kontrollieren zu können, rufen Sie erneut die zuvor erstellte Page 71 im App-Builder auf. Wenn Sie jetzt auf **Run** klicken, wird die Seite geladen und Sie sehen den Report, mit den neu eingefügten Daten.
 
-![](../assets/Kapitel-14/Exkurs_21.jpg)
+![](../assets/Kapitel-14/Exkurs_21.png)
+
 
 # <a name="karten-erstellen"></a>15. Karten erstellen 
 In dieser Aufgabe werden Sie eine Anwendungsseite mit einer Weltkarte erstellen. Die nötigen Daten dafür erlangen wir über eine (in Kapitel 13.2 vorgestellte) REST Data Source.

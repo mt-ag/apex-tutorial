@@ -18,8 +18,6 @@ Es öffnet sich ein Bereich mit weitern Einstellungen, die zum Anpassen des User
 
 ![](../../assets/Kapitel-07/Features_03.png)
 
-
-
 Wenn es sich um eine progressive Web App handelt, ist in der Navigationsleiste ein neuer Eintrag **Install App** zu sehen:
 
 ![](../../assets/Kapitel-07/Features_04.png)
