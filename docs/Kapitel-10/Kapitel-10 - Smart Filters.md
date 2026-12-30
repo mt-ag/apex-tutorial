@@ -19,27 +19,25 @@ from product_info
 - Wählen Sie den Seitentypen **Component** aus.  
 - Wählen Sie den Bereichstypen **Smart Filters** aus.  
  
-![](../../assets/Kapitel-10/Smart_01.jpg)  
+![](../../assets/Kapitel-10/Smart_01.png)  
 
 - Geben Sie als **Page Number 91** ein und als **Page Name Product Filter**. 
 - Wählen Sie die unter dem Punkt **Table/View Name** die zuvor erstellte View (TUTO_P0091_VW) aus.  
 - Deaktivieren Sie im Bereich **Navigation** die *Breadcrumb* und klicken Sie auf **Next**.  
   
-![](../../assets/Kapitel-10/Smart_02.jpg)  
+![](../../assets/Kapitel-10/Smart_02.png)  
 
 - Deaktivieren Sie im letzten Schritt alle Filter und klicken Sie auf den Button **Create Page**.  
- 
-![](../../assets/Kapitel-10/Smart_03.jpg)  
 
 - Rufen Sie anschließend die Seite über den **Run**-Button auf.  
 Die Daten werden als **Classic Report** dargestellt. Darüber befindet sich eine Suchleiste, unter welcher die Filter als Chips angezeigt werden, die im Folgenden hinzugefügt werden.  
 
-![](../../assets/Kapitel-10/Smart_04.jpg)  
+![](../../assets/Kapitel-10/Smart_04.png)  
  
 ## <a name="sf-create-filters"></a>10.3 Create Filters
 - Wechseln Sie zurück in den **Page Designer** und erstellen Sie einen neuen Filter, indem Sie einen Rechtsklick auf den Eintrag **Filters** machen und anschließend **Create Filter** auswählen.  
 
-![](../../assets/Kapitel-10/Smart_05.jpg)  
+![](../../assets/Kapitel-10/Smart_05.png)  
 
 - Wählen Sie das Item aus und ändern Sie die folgenden Felder wie angegeben ab:  
 
@@ -55,7 +53,7 @@ Die Daten werden als **Classic Report** dargestellt. Darüber befindet sich eine
 
 - Starten Sie die Seite, indem Sie auf den Run Button klicken.  
 
-![](../../assets/Kapitel-10/Smart_06.jpg)  
+![](../../assets/Kapitel-10/Smart_06.png)  
 
 Beim Klicken in die Suchleiste, erscheint der Filter *Product Name*. Wenn Sie auf den Filter klicken, werden alle Filteroptionen basierend auf den Werten der Spalte angezeigt. Klicken Sie auf den angezeigten Vorschlag, wird dieser als Filter in die Suchleiste übernommen.  
 
@@ -71,9 +69,9 @@ Beim Klicken in die Suchleiste, erscheint der Filter *Product Name*. Wenn Sie au
   | Type | *Distinct Values* |
   | | |  
 
-![](../../assets/Kapitel-10/Smart_07.jpg)  
+![](../../assets/Kapitel-10/Smart_07.png)  
 
 - Speichern Sie und rufen Sie erneut die Seite auf.  
 Die erstellten Filter für *Product Name* und *Category* werden nun beim Klick in die Suchleiste angezeigt.  
 
-![](../../assets/Kapitel-10/Smart_08.jpg)  
+![](../../assets/Kapitel-10/Smart_08.png)  

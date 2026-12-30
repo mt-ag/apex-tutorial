@@ -64,29 +64,29 @@ Beim Auswählen eines Datensatzes ändern sich die Inhalte der Tabellen und man 
 ## <a name="erstellung-einer-master-detail-detail-seite"></a>5.2 Erstellung einer Master-Detail-Detail Seite
 - Öffnen Sie den **App Builder** über die Navigationsleiste, wählen Sie Ihre Anwendung aus und klicken Sie auf den Button **Create Page**.
 
-![](../../assets/Kapitel-05/Master_Detail_01.jpg)
+![](../../assets/Kapitel-05/Master_Detail_01.png)
 
 - Wählen Sie als Seitentypen **Master Detail** aus.
 
-![](../../assets/Kapitel-05/Master_Detail_02.jpg)
+![](../../assets/Kapitel-05/Master_Detail_02.png)
 
 - Wählen Sie als Bereichstypen **Stacked** aus.
 
-![](../../assets/Kapitel-05/Master_Detail_03.jpg)
+![](../../assets/Kapitel-05/Master_Detail_03.png)
 
 - Geben Sie als **Page Number** ***31*** ein und als **Page Name** ***Customer Orders***. 
 - Wählen Sie im Bereich Master Data Source zunächst die erstellte View für die Master Region als **Table / View** Name aus (*TUTO_P0031_4_VW*).
 - Öffnen Sie anschließend den Navigationsbereich.
 
-![](../../assets/Kapitel-05/Master_Detail_04.jpg)
+![](../../assets/Kapitel-05/Master_Detail_04.png)
 
 - Deaktivieren Sie hier die **Breadcrumb** und klicken Sie anschließend auf den Button **Next**. 
 
-![](../../assets/Kapitel-05/Master_Detail_05.jpg)
+![](../../assets/Kapitel-05/Master_Detail_05.png)
 
 - Wählen Sie als **Primary Key Column 1** die Spalte ***CTMR_ID (Number)*** und klicken Sie auf den Button **Next**.
 
-![](../../assets/Kapitel-05/Master_Detail_06.jpg)
+![](../../assets/Kapitel-05/Master_Detail_06.png)
 
 Eine Region ist ein Bereich auf einer Seite, der als Container für Inhalte dient. Diese Inhalte können z.B. Items oder Unterregionen sein. Regionen können verwendet werden, um Seitenelemente zu gruppieren. Jede Seite in APEX kann eine beliebige Anzahl von Regionen beinhalten. 
 
@@ -99,7 +99,7 @@ Eine Region ist ein Bereich auf einer Seite, der als Container für Inhalte dien
   | Table / View Name | View zur Tabelle Orders (*TUTO_P0031_1_VW*) |
   | | |
 
-![](../../assets/Kapitel-05/Master_Detail_07.jpg)
+![](../../assets/Kapitel-05/Master_Detail_07.png)
  
 - Klicken Sie anschließend auf den Button **Next**.
  
@@ -112,31 +112,31 @@ Eine Region ist ein Bereich auf einer Seite, der als Container für Inhalte dien
   | Detail Column | ORDR__CTMR_ID |
   | | |
 
-![](../../assets/Kapitel-05/Master_Detail_08.jpg)
+![](../../assets/Kapitel-05/Master_Detail_08.png)
 
 - Ihnen wird nun der **Page Designer** der **Seite** ***31*** angezeigt. Über den **Run**-Button können Sie Ihre soeben erstellte Seite betrachten.
 
-![](../../assets/Kapitel-05/Master_Detail_09.jpg)
+![](../../assets/Kapitel-05/Master_Detail_09.png)
 
 - Zur besseren Lesbarkeit der Spalten empfiehlt es sich, die **Spaltenüberschriften** anzupassen. Klicken Sie dazu auf die jeweiligen Spalten in den Interactive Grids (z.B. CTMR_FRST_NAME im Grid Customer Orders) und ändern Sie die Spaltenüberschrift bei Heading rechts in den Spalteneigenschaften. 
 
-![](../../assets/Kapitel-05/Master_Detail_10.jpg)
+![](../../assets/Kapitel-05/Master_Detail_10.png)
 
 - Wiederholen Sie den Vorgang für die weiteren Spalten. Über den **Run**-Button können Sie die veränderte Seite betrachten.
 
-![](../../assets/Kapitel-05/Master_Detail_11.jpg)
+![](../../assets/Kapitel-05/Master_Detail_11.png)
 
 - Da bisher jedoch lediglich eine **Master-Detail** Seite erstellt wurde, wird nun eine weitere **Detail-Region** benötigt. Klicken Sie mit der **rechten Maustaste** auf die **Region** ***Orders by Customer*** und wählen Sie den Eintrag **Create Region Below** aus. 
 
-![](../../assets/Kapitel-05/Master_Detail_12.jpg)
+![](../../assets/Kapitel-05/Master_Detail_12.png)
 
 - Ändern Sie anschließend den **Title** zu ***Items in Order*** und den **Type** zu ***Interactive Grid***. Ändern Sie anschließend unter Source den **Type** zu ***SQL Query***.
 
-![](../../assets/Kapitel-05/Master_Detail_13.jpg)
+![](../../assets/Kapitel-05/Master_Detail_13.png)
 
 - APEX markiert nun unter Source das Feld für die **SQL Query** rot. Hier muss eine entsprechende Query hinterlegt werden, um die Seite lauffähig zu speichern. Sie können entweder direkt in dem Feld tippen oder den Code Editor als modalen Dialog anzeigen lassen. Klicken Sie auf den Button über dem Feld, um den Code Editor aufzurufen.
 
-![](../../assets/Kapitel-05/Master_Detail_14.jpg)
+![](../../assets/Kapitel-05/Master_Detail_14.png)
 
 - Der Code Editor ermöglicht das komfortable Schreiben von SQL-Code und unterstützt den Entwickler mit Zusatzfunktionen wie z. B. Syntax Highlighting und der Validierung des Codes. Geben Sie folgenden Code in dem Code-Editor ein:
   ```sql
@@ -151,25 +151,25 @@ Eine Region ist ein Bereich auf einer Seite, der als Container für Inhalte dien
 
 - Klicken Sie anschließend auf den Button **OK**.
 
-![](../../assets/Kapitel-05/Master_Detail_15.jpg)
+![](../../assets/Kapitel-05/Master_Detail_15.png)
 
 - Wählen Sie bei **Master Detail** die Region ***Orders by Customer*** als Master Region aus.
 
-![](../../assets/Kapitel-05/Master_Detail_16.jpg)
+![](../../assets/Kapitel-05/Master_Detail_16.png)
 
 - Klicken Sie nun im linken Bereich des Page Designers in der Region **Items in Order** unter Columns auf die Spalte **ORDR_ITEM_ORDR_ID**. Wählen Sie anschließend im rechten Bereich die Spalte **ORDR_ID** als **Master Column** aus. Dadurch wird die Verknüpfung zwischen den zwei Regionen hergestellt. 
 
-![](../../assets/Kapitel-05/Master_Detail_17.jpg)
+![](../../assets/Kapitel-05/Master_Detail_17.png)
 
 - Speichern Sie die Änderungen, indem Sie den Button **Save** drücken. Alternativ können Sie direkt den Button **Run** klicken, um zu speichern und daraufhin die Seite aufzurufen.
 
 - Auf der von Ihnen erstellten Seite sind nun drei **Interactive Grids** zu sehen. Wählen Sie in der obersten Region einen beliebigen Eintrag (Kunden) aus.
 
-![](../../assets/Kapitel-05/Master_Detail_18.jpg)
+![](../../assets/Kapitel-05/Master_Detail_18.png)
 
 - In der mittleren Region werden nun alle Bestellungen dieses Kunden angezeigt. Wählen Sie auch hier einen beliebigen Eintrag (Bestellung) aus.
 
-![](../../assets/Kapitel-05/Master_Detail_19.jpg)
+![](../../assets/Kapitel-05/Master_Detail_19.png)
 
 In der untersten Region werden alle Artikel aus der ausgewählten Bestellung angezeigt. Auch wenn hier, wie in den oberen Regionen, ein **Interactive Grid** verwendet wird, ist standardmäßig der Edit-Modus nicht verfügbar, wenn das **Interactive Grid** ohne den Assistenten erstellt wurde. Außerdem wird dem Nutzer zwar die ID der bestellten Artikel aber nicht deren Artikelname angezeigt.  
 
@@ -177,20 +177,20 @@ Um dies zu ändern, wird das **Interactive Grid** in den nächsten Schritten ent
 
 - Öffnen Sie erneut den **Page Designer**. Wählen Sie den **Eintrag** ***Attributes*** bei der **Region** ***Items in Order***. Setzen Sie anschließend den Wert von **Enabled** in dem Bereich **Edit** auf ***Yes***. Dies aktiviert den **Edit-Modus** für das **Interactive Grid**.
 
-![](../../assets/Kapitel-05/Master_Detail_20.jpg)
+![](../../assets/Kapitel-05/Master_Detail_20.png)
 
 - Anschließend muss noch ein Primary Key für das Interactive Grid **Items in Order** festgelegt werden. Dazu klicken Sie auf die Column **ORDR_ITEM_ID** und setzen unter Source den **Primary Key** auf ***Yes***.
 
-![](../../assets/Kapitel-05/Master_Detail_21.jpg)
+![](../../assets/Kapitel-05/Master_Detail_21.png)
  
 - Wählen Sie nun die Spalte **ORDR_ITEM_PRDT_INFO_ID** bei der Region **Items in Order** aus. Ändern Sie den **Type** zu ***Select List***.  
 Eine Select List ist eine Auflistung von Daten, die es dem Benutzer ermöglicht, einen bestimmten Wert auszuwählen.
 
-![](../../assets/Kapitel-05/Master_Detail_22.jpg)
+![](../../assets/Kapitel-05/Master_Detail_22.png)
 
 - APEX meldet, dass eine *List of Values* hinterlegt werden muss. Wenn Sie oben auf das **Message Icon** klicken, erhalten Sie zusätzliche Informationen dazu. 
 
-![](../../assets/Kapitel-05/Master_Detail_23.jpg)
+![](../../assets/Kapitel-05/Master_Detail_23.png)
 
 - Ändern Sie den **Type** der *List of Values* zu ***SQL Query***.
 
@@ -198,7 +198,7 @@ Eine Select List ist eine Auflistung von Daten, die es dem Benutzer ermöglicht,
 
 Nun müssen Sie eine SQL Query hinterlegen. Hinweise zur Erstellung der korrekten Query erhalten Sie über den Reiter **Help**. 
 
-![](../../assets/Kapitel-05/Master_Detail_24.jpg)
+![](../../assets/Kapitel-05/Master_Detail_24.png)
 
 Hinterlegen Sie folgenden Code in dem Feld **SQL Query**:
 ```sql
@@ -207,11 +207,11 @@ select prdt_info_name as d,
 from TUTO_P0031_3_VW
 ```
 
-![](../../assets/Kapitel-05/Master_Detail_25.jpg)
+![](../../assets/Kapitel-05/Master_Detail_25.png)
 
 - Klicken Sie anschließend erst auf den Button **Save** und dann auf den Button **Run**, um die Seite zu speichern und auszuführen.
 
-![](../../assets/Kapitel-05/Master_Detail_26.jpg)
+![](../../assets/Kapitel-05/Master_Detail_26.png)
 
 Sie sehen nun, dass in der untersten **Region** statt der **ID** die zugehörigen **Namen** der Artikel angezeigt werden. Durch eine **Select List** lassen sich nun die entsprechenden Artikel auswählen und ändern. Geändert wurde lediglich das **angezeigte Element**.  
 APEX hinterlegt weiterhin in der Datenbank die **ID**. 
@@ -244,80 +244,80 @@ Die Felder der Spalte **State** im **Interactive Grid** können bislang über ei
 
 - Wird nun ein Feld in der Spalte editiert, öffnet sich durch den **Pfeil**-Button rechts ein Auswahlmenü, das durch ein eigenes Eingabefeld nach Einträgen durchsucht werden kann.
 
-![](../../assets/Kapitel-05/Master_Detail_27.jpg)
+![](../../assets/Kapitel-05/Master_Detail_27.png)
 
-- APEX bietet weitere Optionen, um das Popupfenster anzupassen. Wechseln Sie zurück in den **Page Designer**, um einige von ihnen auszuprobieren. Ändern Sie von der Column **CTMR_STATE** die Einstellung **Display as** auf ***Modal Dialog***. Aktivieren Sie außerdem die Option **Search as You Type**. 
+- APEX bietet weitere Optionen, um das Popupfenster anzupassen. Wechseln Sie zurück in den **Page Designer**, um einige von ihnen auszuprobieren. Ändern Sie von der Column **CTMR_STATE** die Einstellung **Display as** auf ***Modal Dialog***. Aktivieren Sie außerdem die Option **Fetch on Search**. 
 
-![](../../assets/Kapitel-05/Master_Detail_28.jpg)
+![](../../assets/Kapitel-05/Master_Detail_28.png)
 
 - Speichern Sie und rufen Sie die Seite erneut auf.
 
 - Das Auswahlfenster öffnet sich nun in einem separaten, modalen Dialog, außerdem fällt der **Search**-Button weg. Stattdessen werden die Einträge direkt bei einer Eingabe in das Textfeld durchsucht.
 
-![](../../assets/Kapitel-05/Master_Detail_29.jpg)
+![](../../assets/Kapitel-05/Master_Detail_29.png)
 
 - Neben den gezeigten Anpassungen ist es außerdem möglich, die Auswahl mehrerer Einträge zu ermöglichen. Dies funktioniert über die Option **Multiple Values**. Die ausgewählten Werte werden dann wie unten gezeigt aneinandergereiht und können einzeln wieder gelöscht werden. Hierbei sollte jedoch immer beachtet werden, ob das Datenmodell mehrwertige Attribute unterstützt.
 
-![](../../assets/Kapitel-05/Master_Detail_30.jpg)
+![](../../assets/Kapitel-05/Master_Detail_30.png)
 
 - Weiterhin ist es möglich, Einträge als Tupel mit mehreren Attributen anzuzeigen. Hierfür muss die List of Values als **Shared Components** in der Anwendung hinterlegt sein.
 
 - Öffnen Sie den **App Builder**, wählen Sie Ihre Anwendung und klicken Sie auf **Shared Components**. 
 
-![](../../assets/Kapitel-05/Master_Detail_31.jpg)
+![](../../assets/Kapitel-05/Master_Detail_31.png)
 
 *Shared Components* sind allgemeine Elemente, die auf einer oder beliebig vielen Seiten einer Anwendung benutzt werden können.
 
 - Klicken Sie auf den Eintrag **List of Values**.
 
-![](../../assets/Kapitel-05/Master_Detail_32.jpg)
+![](../../assets/Kapitel-05/Master_Detail_32.png)
 
 - Sie sehen eine Auflistung der angelegten Listen. Klicken Sie **Create**, um eine neue List of Values anzulegen.
 
-![](../../assets/Kapitel-05/Master_Detail_33.jpg)
+![](../../assets/Kapitel-05/Master_Detail_33.png)
 
 - Wählen Sie die Option **From Scratch** und klicken Sie auf **Next**.
 
-![](../../assets/Kapitel-05/Master_Detail_34.jpg)
+![](../../assets/Kapitel-05/Master_Detail_34.png)
 
 - Geben Sie als Namen der Liste **States** ein und wählen Sie die Option **Dynamic**. Klicken Sie anschließend auf **Next**.
 
-![](../../assets/Kapitel-05/Master_Detail_35.jpg)
+![](../../assets/Kapitel-05/Master_Detail_35.png)
 
 - Wählen Sie die unter dem Punkt **Table/View Name** die zuvor erstellte View (*TUTO_P00031_5_VW*) aus und klicken Sie auf **Next**.
 
-![](../../assets/Kapitel-05/Master_Detail_36.jpg)
+![](../../assets/Kapitel-05/Master_Detail_36.png)
 
 - Wählen Sie sowohl als **Return Column** als auch als **Display Column** die Spalte ***STTS_ST*** aus und klicken Sie auf **Create**.
 
-![](../../assets/Kapitel-05/Master_Detail_37.jpg)
+![](../../assets/Kapitel-05/Master_Detail_37.png)
 
 - Um mehrere Spalten als angezeigte Spalten zu hinterlegen, sind nachträgliche Anpassungen an der List of Value notwendig. Klicken Sie dafür auf den zugehörigen Eintrag.
 
-![](../../assets/Kapitel-05/Master_Detail_38.jpg)
+![](../../assets/Kapitel-05/Master_Detail_38.png)
 
 - Klicken Sie auf den Button **Select Columns** im unteren Teil des Bildschirms.
 
-![](../../assets/Kapitel-05/Master_Detail_39.jpg)
+![](../../assets/Kapitel-05/Master_Detail_39.png)
 
 - Verschieben Sie im sich öffnenden Fenster den Eintrag zur Spalte **STTS_STATE_NAME** in das rechte Feld, indem Sie den Eintrag auswählen und auf die Pfeil-Schaltfläche in der Mitte klicken. Klicken Sie anschließend auf den Button **Update**.
 
-![](../../assets/Kapitel-05/Master_Detail_40.jpg)
+![](../../assets/Kapitel-05/Master_Detail_40.png)
 
 - Damit auch die bislang dargestellte Spalte STATE weiterhin sichtbar ist, geben Sie in der zugehörigen Zeile unter **Heading** ***State*** ein und ändern Sie die Optionen **Visible** und **Searchable** auf ***On*** bzw. ***Enabled***. Ändern Sie das Heading in der Zeile darunter auf **State Name**.
 
 - Klicken Sie abschließend den Button **Apply Changes** um die Änderungen zu speichern.
 
-![](../../assets/Kapitel-05/Master_Detail_41.jpg)
+![](../../assets/Kapitel-05/Master_Detail_41.png)
 
 - Klicken Sie auf die Schaltfläche mit dem **Stiftsymbol** und der Seitennummer **31**, um direkt in den **Page Designer** zurückzukehren.
 
-![](../../assets/Kapitel-05/Master_Detail_42.jpg)
+![](../../assets/Kapitel-05/Master_Detail_42.png)
 
 - Ändern Sie dort für die Region Customers in der Spalte **CTMR_STATE** den **Type** im Reiter List of Values in ***Shared Components*** und den Wert von **List of Values** in ***STATES***.
 
-![](../../assets/Kapitel-05/Master_Detail_43.jpg)
+![](../../assets/Kapitel-05/Master_Detail_43.png)
 
 - Speichern Sie die Seite und aktualisieren den Tab mit der geöffneten Anwendung. Im Dialogfenster werden nun zu jedem Eintrag die Attributwerte zu **State** und **State Name** angezeigt.
 
-![](../../assets/Kapitel-05/Master_Detail_44.jpg)
+![](../../assets/Kapitel-05/Master_Detail_44.png)

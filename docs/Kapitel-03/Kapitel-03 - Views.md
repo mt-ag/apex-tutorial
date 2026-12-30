@@ -26,11 +26,11 @@ Der **Object Browser** ist in zwei Bereiche unterteilt. Auf der linken Seite wir
 
 - Navigieren Sie über das Dropdown-Menü **SQL Workshop** zu dem Eintrag **Object Browser**.   
 
-![](../../assets/Kapitel-03/Object_Browser_1.jpg)  
+![](../../assets/Kapitel-03/Object_Browser_1.png)  
 
 - Starten Sie den Assistenten zum Erstellen einer View. Öffnen Sie dazu das Dropdown-Menü über das + und klicken auf den Eintrag View.  
 
-![](../../assets/Kapitel-03/Object_Browser_Add_View.jpg)  
+![](../../assets/Kapitel-03/Object_Browser_Add_View.png)  
 
 Es öffnet sich ein Assistent zur Erstellung der View.    
 Nun müssen Sie den entsprechenden Code sowie einen Namen für die View hinterlegen. Um eine einheitliche Benennung über verschiedene Anwendungen hinweg zu erzielen, empfiehlt sich die Verwendung von Namenskonventionen.  
@@ -53,13 +53,13 @@ In diesem Fall setzt sich die Bezeichnung der View wie folgt zusammen:
 
 - Achten Sie beim Einfügen auf die Formatierung der Abfrage. Sollte Ihre Formatierung nicht wie gezeigt aussehen, formatieren Sie sie entsprechend.  
 
-![](../../assets/Kapitel-03/Object_Browser_Create_View_1.jpg)
+![](../../assets/Kapitel-03/Object_Browser_Create_View_1.png)
 
 - Abschließend klicken Sie auf den Button **Create View**.  
 
 - So sollte Ihre fertige View aussehen:  
 
-![](../../assets/Kapitel-03/Object_Browser_Create_View_3.jpg)  
+![](../../assets/Kapitel-03/Object_Browser_Create_View_3.png)  
 
 ## <a name="pageprocesses"></a>3.2 Page Processes
 **Page Processes** werden zu bestimmten, festgelegten Zeitpunkten ausgeführt, beispielsweise beim Aufrufen der Seite oder beim Speichern. Durch sie werden Aufrufe der Applikationslogik oder Datenbank-Operationen realisiert. Für die Verarbeitung eines Formulars sind in APEX zwei Prozesse verantwortlich: **Form – Initialization** und **Form – Automatic Row Processing (DML)**.  
@@ -70,45 +70,46 @@ Im Folgenden wird die erstellte View dem DML-Prozess zugeordnet und einige klein
 
 - Gehen Sie in den Page Designer, indem Sie oben in der Leiste auf den **App Builder** klicken, dann auf Ihre **Anwendung** und dann auf die Seite 3 - ***State***.  
 
-![](../../assets/Kapitel-03/Page_Process_1.jpg)  
+![](../../assets/Kapitel-03/Page_Process_1.png)  
   
 - Klicken Sie auf die Region **State** und ändern Sie den **Table Name** auf die eben erstellte View ***TUTO_P0003_VW***.  
 
-![](../../assets/Kapitel-03/Page_Process_2.jpg)  
+![](../../assets/Kapitel-03/Page_Process_2.png)  
+![](../../assets/Kapitel-03/Page_Process_2_2.png)  
 
 - Klicken Sie nun auf den Reiter **Processing** (die beiden Pfeile links oben)  
 
-![](../../assets/Kapitel-03/Page_Process_3.jpg)  
+![](../../assets/Kapitel-03/Page_Process_3.png)  
 
 - Wählen Sie den Process **Process form State** aus, um das Processing anzupassen.  
 
-![](../../assets/Kapitel-03/Page_Process_4.jpg)  
+![](../../assets/Kapitel-03/Page_Process_4.png)  
 
-- Ändern Sie den **Target Type** auf ***Region Source***.  
+- Stellen Sie sicher, dass der **Target Type** auf ***Region Source*** steht.  
 
-![](../../assets/Kapitel-03/Page_Process_5.jpg)  
+![](../../assets/Kapitel-03/Page_Process_5.png)  
 
-Dies sorgt nun dafür, dass für das Processing die gleiche Quelle verwendet wird, wie für die Region. In unserem Fall ist das die eben erstellte View. 
-Wird in der Zukunft die Datenquelle der Region geändert, muss das Processing nicht mehr angepasst werden.   
+Dies sorgt dafür, dass für das Processing die gleiche Quelle verwendet wird, wie für die Region. In unserem Fall ist das die eben erstellte View. 
+Wird die Datenquelle der Region geändert, muss das Processing, anders als bei der Option ***Table/View***, nicht angepasst werden.   
 
 Wenn man in APEX Reports und Forms über den Wizard erstellt, werden die benötigten Standard-Processings (z.B. zum Einfügen oder Updaten von Daten) automatisiert erstellt.  
 
 - Gehen Sie danach wieder in den ersten Reiter **Rendering** mit der Übersicht der Elemente auf der Seite und klicken Sie unter State – Items auf **P3_STTS_ID**. Prüfen Sie, ob der **Type** ***Hidden*** ist. Wenn nicht, ändern Sie ihn entsprechend ab.   
 
-![](../../assets/Kapitel-03/Page_Process_7.jpg)  
+![](../../assets/Kapitel-03/Page_Process_7.png)  
 
 - Klicken Sie anschließend auf **Save**.   
 
-![](../../assets/Kapitel-03/Page_Process_8.jpg)  
+![](../../assets/Kapitel-03/Page_Process_8.png)  
 
 - Wechseln Sie zur Seite ***STATES***, indem Sie den **Dialog** in der **Breadcrumb-Leiste** aufrufen und dort die Seite 2 ***STATES*** auswählen.  
  
-![](../../assets/Kapitel-03/Page_Process_9.jpg)  
+![](../../assets/Kapitel-03/Page_Process_9.png)  
 
-- Im Page Designer klicken Sie im Bereich **States** unter Columns auf **STTS_UPDATED_BY** und setzen den **Type** auf ***Hidden Column***. Das gleiche wiederholen Sie für die Spalte **STTS_UPDATED_DD** und klicken anschließend auf **Save**. Nun werden die entsprechenden Spalten im Report ausgeblendet.  
+- Im Page Designer klicken Sie im Bereich **States** unter Columns auf **STTS_UPDATED_BY** und setzen den **Type** auf ***Hidden***. Das gleiche wiederholen Sie für die Spalte **STTS_UPDATED_DD** und klicken anschließend auf **Save**. Nun werden die entsprechenden Spalten im Report ausgeblendet.  
 
-![](../../assets/Kapitel-03/Page_Process_10.jpg)  
+![](../../assets/Kapitel-03/Page_Process_10.png)  
 
 - Wenn Sie jetzt die Anwendung im anderen Tab aktualisieren, können Sie Ihre Änderungen sehen.  
 
-![](../../assets/Kapitel-03/Page_Process_11.jpg)
+![](../../assets/Kapitel-03/Page_Process_11.png)

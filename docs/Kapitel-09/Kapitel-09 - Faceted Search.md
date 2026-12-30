@@ -26,29 +26,27 @@ from product_info
 - Wählen Sie den Seitentypen **Component** aus.
 - Wählen Sie den Bereichstypen **Faceted Search** aus.
  
-![](../../assets/Kapitel-09/Faceted_01.jpg) 
+![](../../assets/Kapitel-09/Faceted_01.png) 
 
 - Geben Sie als **Page Number *51*** ein und als **Page Name *Product Search***. 
 - Wählen Sie die unter dem Punkt **Table/View Name** die zuvor erstellte View (TUTO_P0051_VW) aus.
 - Deaktivieren Sie im Bereich **Navigation** die *Breadcrumb* und klicken Sie auf **Next**.
 
-![](../../assets/Kapitel-09/Faceted_02.jpg) 
+![](../../assets/Kapitel-09/Faceted_02.png) 
   
 - Deaktivieren Sie im letzten Schritt alle Facets und klicken Sie auf den Button **Create Page**.
-
-![](../../assets/Kapitel-09/Faceted_03.jpg) 
 
 - Rufen Sie anschließend die Seite über den **Run**-Button auf. 
 
 Die Daten werden im rechten Seitenbereich als **Classic Report** dargestellt. Links davon befindet sich die Such- bzw. Filterleiste, in der sich bislang nur ein Suchfeld befindet, mit dem nach bestimmten Daten gesucht werden kann. Im Folgenden sollen dort weitere Optionen in Form von Facets hinzugefügt werden.
 
-![](../../assets/Kapitel-09/Faceted_04.jpg) 
+![](../../assets/Kapitel-09/Faceted_04.png) 
 
 ## <a name="fs-create-facets"></a>9.3	Create Facets
 
 - Wechseln Sie zurück in den **Page Designer** und erstellen Sie ein neues **Facet**, indem Sie einen Rechtsklick auf den Eintrag **Facets** machen und anschließend **Create Facet** auswählen. 
 
-![](../../assets/Kapitel-09/Faceted_05.jpg) 
+![](../../assets/Kapitel-09/Faceted_05.png) 
 
 - Wählen Sie das Item aus und ändern Sie die folgenden Felder wie angegeben ab:
 
@@ -63,17 +61,17 @@ Die Daten werden im rechten Seitenbereich als **Classic Report** dargestellt. Li
 | SQL Query | select distinct prdt_info_category as d, <br> prdt_info_category as r <br> from TUTO_P0051_VW| 
 | | |
 
-![](../../assets/Kapitel-09/Faceted_06.jpg) 
+![](../../assets/Kapitel-09/Faceted_06.png) 
 
 Scrollen Sie weiter bis zum Abschnitt **Source**. Ändern Sie die Database Column auf **PRDT_INFO_CATEGORY**.
 
-![](../../assets/Kapitel-09/Faceted_06a.jpg) 
+![](../../assets/Kapitel-09/Faceted_06a.png) 
 
 - Starten Sie die **Seite**, indem Sie auf den **Run**-Button klicken.
 
 In der Faceted Search Region befindet sich jetzt ein neues Element mit drei Checkboxen. Durch diese können die angezeigten Daten rechts anhand der Werte in der Spalte *Category* dynamisch gefiltert werden.
 
-![](../../assets/Kapitel-09/Faceted_07.jpg) 
+![](../../assets/Kapitel-09/Faceted_07.png) 
 
 - Wechseln Sie wieder in den **Page Designer**, um ein neues **Facet** zu erstellen. Dieses modifizieren Sie nach den folgenden Vorgaben:
 
@@ -90,18 +88,18 @@ In der Faceted Search Region befindet sich jetzt ein neues Element mit drei Chec
   | Type | *Static Values* | 
   | | |
 
-![](../../assets/Kapitel-09/Faceted_08.jpg) 
+![](../../assets/Kapitel-09/Faceted_08.png) 
 
 - Zur Eingabe der **List of Values** – Werte klicken Sie auf die Schaltfläche neben **Static Values**. Daraufhin öffnet sich folgendes Fenster, in dem Sie die angegebenen Werte eintragen:
  
-![](../../assets/Kapitel-09/Faceted_09.jpg) 
+![](../../assets/Kapitel-09/Faceted_09.png) 
 
 - Setzen Sie unter **Source** die **Database Column** auf **PRDT_INFO_LIST_PRICE** und den **Data Type** für die Spalte **LIST_PRICE** auf ****NUMBER****.  
 
 - Speichern Sie und rufen Sie erneut die Seite auf. 
 
-![](../../assets/Kapitel-09/Faceted_10.jpg) 
+![](../../assets/Kapitel-09/Faceted_10.png) 
 
 Das neu erstellte Facet enthält wie auch das *Category-Facet* diverse Checkboxen, um die angezeigten Daten zu filtern. Darunter befinden sich zwei Eingabefelder, in die manuell Werte als Ober- und Untergrenze eingetragen werden können.
 
-![](../../assets/Kapitel-09/Faceted_11.jpg) 
+![](../../assets/Kapitel-09/Faceted_11.png) 

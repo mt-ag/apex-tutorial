@@ -35,33 +35,33 @@ Ziel dieses Kapitels ist es, ein Chart zu erstellen, welches das Verhältnis der
 
 - Klicken Sie mit der rechten Maustaste auf die *Breadcrumb* **Apex TUTORIAL** und wählen Sie **Delete** aus. 
 
-![](../../assets/Kapitel-06/Charts_01.jpg)
+![](../../assets/Kapitel-06/Charts_01.png)
 
 - Löschen Sie ebenfalls die Region **Page Navigation**.
 
-- Klicken Sie mit der rechten Maustaste auf den Eintrag **Components**. Wählen Sie hier **Create Region**.
+- Klicken Sie mit der rechten Maustaste auf den Eintrag **Body**. Wählen Sie hier **Create Region**.
 
-![](../../assets/Kapitel-06/Charts_02.jpg)
+![](../../assets/Kapitel-06/Charts_02.png)
 
 - Wählen Sie nun die von Ihnen erstellte Region aus und ändern Sie den **Title** zu ***Orders per Category*** und den **Type** zu ***Chart***.
 
-![](../../assets/Kapitel-06/Charts_03.jpg)
+![](../../assets/Kapitel-06/Charts_03.png)
 
 - Wählen Sie nun den Eintrag **NEW** unter Series aus und ändern Sie den **Titel** in ***Orders***. 
 - Unter Source wählen Sie als **Location** die Einstellung ***Local Database*** aus und geben als **Table Name** die soeben erstellte View (***TUTO_P0001_VW***).
 
-![](../../assets/Kapitel-06/Charts_04.jpg)
+![](../../assets/Kapitel-06/Charts_04.png)
 
 - Ändern Sie nun den Wert für **Label** zu der Spalte ***PRDT_INFO_CATEGORY*** und den Wert für **Value** zu der Spalte ***ORDR_TOTAL***.
 
-![](../../assets/Kapitel-06/Charts_05.jpg)
+![](../../assets/Kapitel-06/Charts_05.png)
 
 - Wechseln Sie nun bei Orders per Category zu in den Reiter **Attributes**. Ändern Sie den **Type** zu ***Pie***. Nun wird Ihr Diagramm als Kreisdiagramm dargestellt. Kreis/Kuchen-Diagramme sind Darstellungsformen für Teilwerte eines Ganzen in Form eines Kreises. Der gesamte Kreis steht für die Summe der einzelnen Kreissektoren. 
 
-![](../../assets/Kapitel-06/Charts_06.jpg)
+![](../../assets/Kapitel-06/Charts_06.png)
 
 - Klicken Sie anschließend auf den Button **Run**.
 
 - Sie sehen nun, dass auf Ihrer Startseite das Verhältnis der Käufe sortiert nach Kategorien angezeigt wird. 
 
-![](../../assets/Kapitel-06/Charts_07.jpg)
+![](../../assets/Kapitel-06/Charts_07.png)

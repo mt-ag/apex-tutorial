@@ -22,17 +22,16 @@ from product_info
 
 ## <a name="cards-seite-erstellen"></a>8.2	Seite erstellen
 
-- Öffnen Sie den **App Builder** über die Navigationsleiste, wählen Sie Ihre Anwendung aus und klicken Sie auf den Button **Create Page**.  
-- Wählen Sie den Seitentypen **Report** aus.  
+- Öffnen Sie den **App Builder** über die Navigationsleiste, wählen Sie Ihre Anwendung aus und klicken Sie auf den Button **Create Page**.  .  
 - Wählen Sie den Bereichstypen **Cards** aus.  
 
-![](../../assets/Kapitel-08/Cards_01.jpg)
+![](../../assets/Kapitel-08/Cards_01.png)
 
-- Geben Sie als **Page Number *41*** und als **Page Name *Products*** ein. Klicken Sie anschließend auf den Button **Next**.  
+- Geben Sie als **Page Number *41*** und als **Page Name *Products*** ein.  
 - Wählen Sie die unter dem Punkt **Table/View Name** die zuvor erstellte View (TUTO_P0041_VW) aus.  
 - Deaktivieren Sie im Bereich **Navigation** die *Breadcrumb* und klicken Sie auf **Next**.  
 
-![](../../assets/Kapitel-08/Cards_02.jpg) 
+![](../../assets/Kapitel-08/Cards_02.png) 
 
 - Anschließend geben Sie die Attribute Ihrer Card an. Als Format zur Anordnung nehmen Sie **Grid**. Das sorgt dafür, dass die Karten in einem gleichmäßigen Raster angeordnet werden.   
 
@@ -47,17 +46,17 @@ Nun müssen Sie noch angeben, welche Daten, wo in der Card angezeigt werden. Ein
   |**Badge Column** | PRDT_INFO_LIST_PRICE |
   |  |  |  
 
-![](../../assets/Kapitel-08/Cards_03.jpg)  
+![](../../assets/Kapitel-08/Cards_03.png)  
 
 - Klicken Sie auf **Run** und rufen Sie Ihre neu erstellte Seite auf.  
 
-![](../../assets/Kapitel-08/Cards_04.jpg) 
+![](../../assets/Kapitel-08/Cards_04.png) 
 
 Sie sehen, dass die Produkte nun in Form von Cards dargestellt werden. Der Title der Card ist der Produktname, im Body wird das Produkt kurz beschrieben. Die Initialen zeigen die Kategorie des Produkts an (z.B. AC für Accessoires) und in der Badge sehen Sie den Preis des Produkts.  
 
 Oben auf der Seite befindet sich eine Select List zur Auswahl, wie die Cards sortiert werden sollen. Um die angezeigten Namen der Sortierfelder anzupassen, wechseln Sie auf die Seite im Page Designer und navigieren zum Page Item **P41_ORDER_BY**. Rechts in den Eigenschaften des Page Items öffnen Sie die **Static Values** im Punkt **List of Values**. 
 
-![](../../assets/Kapitel-08/Cards_05.jpg) 
+![](../../assets/Kapitel-08/Cards_05.png) 
 
 Hier können SIe die angezeigten Sortierkriterien unter Display Value anpassen. Tragen Sie hier die folgenden Werte aus der linken Spalte ein und bestätigen mit **OK**.
 
@@ -68,11 +67,11 @@ Hier können SIe die angezeigten Sortierkriterien unter Display Value anpassen. 
   |Product List Price | **PRDT_INFO_LIST_PRICE** |
   |  |  | 
 
-![](../../assets/Kapitel-08/Cards_06.jpg) 
+![](../../assets/Kapitel-08/Cards_06.png) 
 
 - Mit einem Klick auf **Run** können Sie sich die Veränderung auf der Seite anschauen.
 
-![](../../assets/Kapitel-08/Cards_07.jpg) 
+![](../../assets/Kapitel-08/Cards_07.png) 
  
 ## <a name="cards-mit-bild-erstellen"></a>8.3	Cards mit Bild erstellen
 
@@ -81,14 +80,14 @@ In diesem Schritt werden Sie das Aussehen der Cards ändern und die Titelbilder 
 
 - Wählen Sie als **Source *BLOB Column*** und dann unter **BLOB_Column *PRDT_INFO_PRODUCT_IMAGE*** aus. 
 
-![](../../assets/Kapitel-08/Cards_08.jpg)
+![](../../assets/Kapitel-08/Cards_08.png)
 
 - Legen Sie außerdem ***PRDT_INFO_ID*** als **Primary Key Column 1** fest.  
 
-![](../../assets/Kapitel-08/Cards_09.jpg)
+![](../../assets/Kapitel-08/Cards_09.png)
 
 - Rufen Sie anschließend die Seite über den **Run**-Button auf.  
 
 - In den Cards werden nun zusätzlich die Produktbilder angezeigt. 
 
-![](../../assets/Kapitel-08/Cards_10.jpg)
+![](../../assets/Kapitel-08/Cards_10.png)

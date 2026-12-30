@@ -23,31 +23,31 @@ Verwenden Sie das beigefügte SQL-Skript (**Skript.sql**), um die Daten wie im F
 
 - Navigieren Sie zum **SQL-Workshop**, indem Sie eine der zwei rot markierten Möglichkeiten wählen.
 
-![](../../assets/Kapitel-01/Open_SQL_Workshop.jpg) 
+![](../../assets/Kapitel-01/Open_SQL_Workshop.png) 
 
 - Wenn Sie sich im **SQL Workshop** befinden, klicken Sie dort auf **SQL Scripts**.
 
-![](../../assets/Kapitel-01/Open_SQL_Skripts.jpg)
+![](../../assets/Kapitel-01/Open_SQL_Skripts.png)
 
 - Klicken Sie nun auf **Upload**.
 
-![](../../assets/Kapitel-01/SQL_Workshop_open_upload.jpg)
+![](../../assets/Kapitel-01/SQL_Workshop_open_upload.png)
 
 - Wählen Sie das Skript **Skript.sql** aus, welches sich in dem Ordner **Kapitel-01** befindet. Laden Sie das Skript durch Klicken auf den Upload-Button hoch bzw. ziehen Sie es in das vorgesehene Feld.
 
-![](../../assets/Kapitel-01/SQL_Workshop_upload_Skript.jpg)
+![](../../assets/Kapitel-01/SQL_Workshop_upload_Skript.png)
 
 - Starten Sie das Skript, indem Sie auf den **Run**-Button drücken.
 
-![](../../assets/Kapitel-01/SQL_Workshop_run_Skript_1.jpg)
+![](../../assets/Kapitel-01/SQL_Workshop_run_Skript_1.png)
 
-- Klicken Sie auf **Run Now**.
+- Klicken Sie auf **Run**.
 
-![](../../assets/Kapitel-01/SQL_Workshop_run_Skript_2.jpg)
+![](../../assets/Kapitel-01/SQL_Workshop_run_Skript_2.png)
 
 - Nach dem erfolgreichen Import sollten Sie folgendes Ergebnis sehen:
 
-![](../../assets/Kapitel-01/SQL_Workshop_result.jpg)
+![](../../assets/Kapitel-01/SQL_Workshop_result.png)
 
 Es sollten jetzt alle Tabellen und Daten, welche für dieses Tutorial benötigt werden, in Ihrem Workspace vorhanden sein.  
 
